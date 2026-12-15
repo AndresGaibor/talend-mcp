@@ -13,6 +13,7 @@ import {
 import type {
   BridgeCapabilities,
   BridgeDialogoAtendido,
+  BridgeError,
   BridgeEnvironment,
   BridgeLogTail,
   BridgePingPayload,
@@ -91,6 +92,26 @@ export class RespuestaDelBridgeDemasiadoGrande extends Error {
     super(`El bridge devolvio ${recibidos} bytes y el tope es ${maxBytes}. No se lee la respuesta entera para no agotar la memoria del MCP.`);
     this.name = "RespuestaDelBridgeDemasiadoGrande";
   }
+}
+
+function esRegistro(value: unknown): value is Record<string, unknown> {
+  return value !== null && typeof value === "object" && !Array.isArray(value);
+}
+
+function errorDelBridge(value: unknown): BridgeError {
+  if (esRegistro(value) && typeof value.code === "string" && typeof value.message === "string") {
+    return {
+      code: value.code,
+      message: value.message,
+      ...(esRegistro(value.details) ? { details: value.details } : {}),
+    };
+  }
+  const raw = typeof value === "string" ? value : "El bridge rechazo la operacion";
+  const prefixed = raw.match(/^([A-Z][A-Z0-9_]+):\s*(.*)$/);
+  return {
+    code: prefixed?.[1] ?? "BRIDGE_OPERATION_FAILED",
+    message: prefixed?.[2] || raw,
+  };
 }
 
 /** Clasifica el fallo de red que merece la pena recuperar. */
@@ -279,6 +300,20 @@ export class BridgeTransportClient {
               code: `HTTP_${response.status}`,
               message: this.extractMessage(parsed, rawText, response.statusText),
             },
+          },
+        };
+      }
+
+      if (esRegistro(parsed) && parsed.ok === false && (parsed.source === "studio-bridge" || typeof parsed.endpoint === "string")) {
+        return {
+          resultado: {
+            ok: false,
+            source: "studio-bridge",
+            confidence: parsed.confidence === "high" || parsed.confidence === "medium" ? parsed.confidence : "low",
+            endpoint: typeof parsed.endpoint === "string" ? parsed.endpoint : endpoint,
+            status: response.status,
+            rawText,
+            error: errorDelBridge(parsed.error),
           },
         };
       }

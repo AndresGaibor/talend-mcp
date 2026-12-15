@@ -42,8 +42,20 @@ export interface ComponentDetails {
   raw?: Record<string, unknown>;
 }
 
+function firstText(...values: unknown[]): string | undefined {
+  return values.find((value): value is string => typeof value === "string" && value.trim().length > 0);
+}
+
+function firstNumber(...values: unknown[]): number | undefined {
+  return values.find((value): value is number => typeof value === "number" && Number.isFinite(value));
+}
+
 export class JobInspectorService {
   private bridge: TalendStudioBridgeClient | null = null;
+
+  constructor(bridge: TalendStudioBridgeClient | null = null) {
+    this.bridge = bridge;
+  }
 
   private async getBridge(): Promise<TalendStudioBridgeClient> {
     if (!this.bridge) {
@@ -60,45 +72,52 @@ export class JobInspectorService {
       throw new Error("No se pudo obtener el job activo");
     }
 
-    const jobModel = jobResult.data.job as Record<string, unknown>;
-    const jobUniqueName = (jobModel.uniqueName as string) ?? (jobModel.label as string);
+    const model = jobResult.data as Record<string, unknown>;
+    const jobModel = (model.job as Record<string, unknown> | undefined) ?? {};
+    const modelComponents = Array.isArray(model.components) ? model.components as Record<string, unknown>[] : [];
+    const modelConnections = Array.isArray(model.connections) ? model.connections as Record<string, unknown>[] : [];
+    const jobUniqueName = firstText(jobModel.uniqueName, jobModel.label, jobModel.getName, jobModel.getLabel) ?? "";
 
     const componentsResult = await bridge.activeJobDetails();
     const components: ActiveJobComponent[] = [];
     const connections: ActiveJobConnection[] = [];
+    const detailData = componentsResult.ok && componentsResult.data && typeof componentsResult.data === "object"
+      ? componentsResult.data as Record<string, unknown>
+      : {};
+    const detailComponents = Array.isArray(detailData.components) ? detailData.components as Record<string, unknown>[] : [];
+    const detailConnections = Array.isArray(detailData.connections) ? detailData.connections as Record<string, unknown>[] : [];
+    const componentsToMap = detailComponents.length > 0 ? detailComponents : modelComponents;
+    const connectionsToMap = detailConnections.length > 0 ? detailConnections : modelConnections;
 
-    if (componentsResult.ok && componentsResult.data) {
-      const data = componentsResult.data as Record<string, unknown>;
+    for (const [index, comp] of componentsToMap.entries()) {
+      const uniqueName = firstText(comp.uniqueName, comp.id);
+      const modelComp = modelComponents.find((candidate) =>
+        firstText(candidate.uniqueName, candidate.id) === uniqueName) ?? modelComponents[index] ?? {};
+      components.push({
+        id: firstText(comp.id, comp.uniqueName, modelComp.id, modelComp.uniqueName) ?? "",
+        uniqueName: firstText(comp.uniqueName, comp.id, modelComp.uniqueName, modelComp.id) ?? "",
+        label: firstText(comp.label, modelComp.label) ?? "",
+        componentName: firstText(comp.componentName, modelComp.componentName) ?? "",
+        x: firstNumber(comp.posX, modelComp.posX, comp.x, modelComp.x) ?? 0,
+        y: firstNumber(comp.posY, modelComp.posY, comp.y, modelComp.y) ?? 0,
+        parameters: (comp.parameters as Record<string, unknown>) ?? {},
+        schema: comp.schema as Record<string, unknown>,
+        connectors: comp.connectors as Record<string, unknown>,
+      });
+    }
 
-      if (Array.isArray(data.components)) {
-        for (const comp of data.components as Record<string, unknown>[]) {
-          components.push({
-            id: (comp.id as string) ?? "",
-            uniqueName: (comp.uniqueName as string) ?? (comp.id as string) ?? "",
-            label: (comp.label as string) ?? "",
-            componentName: (comp.componentName as string) ?? "",
-            x: (comp.x as number) ?? 0,
-            y: (comp.y as number) ?? 0,
-            parameters: (comp.parameters as Record<string, unknown>) ?? {},
-            schema: comp.schema as Record<string, unknown>,
-            connectors: comp.connectors as Record<string, unknown>,
-          });
-        }
-      }
-
-      if (Array.isArray(data.connections)) {
-        for (const conn of data.connections as Record<string, unknown>[]) {
-          connections.push({
-            from: (conn.from as string) ?? "",
-            to: (conn.to as string) ?? "",
-            connectorType: (conn.connectorType as string) ?? "",
-          });
-        }
-      }
+    for (const [index, conn] of connectionsToMap.entries()) {
+      const modelConn = modelConnections.find((candidate) =>
+        firstText(candidate.name) !== undefined && firstText(candidate.name) === firstText(conn.name)) ?? modelConnections[index] ?? {};
+      connections.push({
+        from: firstText(conn.from, conn.source, modelConn.from, modelConn.source) ?? "",
+        to: firstText(conn.to, conn.target, modelConn.to, modelConn.target) ?? "",
+        connectorType: firstText(conn.connectorType, conn.type, conn.connectorName, modelConn.connectorType, modelConn.type, modelConn.connectorName) ?? "",
+      });
     }
 
     return {
-      jobName: (jobModel.label as string) ?? "",
+      jobName: firstText(jobModel.label, jobModel.getLabel, jobModel.getName) ?? "",
       uniqueName: jobUniqueName,
       components,
       connections,

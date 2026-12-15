@@ -34,11 +34,11 @@ export const INPUT_RULES: PatternRule[] = [
       "proveer_credenciales_db",
     ],
     suggestedTools: [
-      "talend_dataset_inspect_csv_folder",
+      "talend_datasets_inspect_csv_folder",
       "talend_job_generate_from_pipeline_spec",
-      "talend_job_validate_design",
+      "talend_validation_validate_design",
       "talend_job_run_by_name",
-      "talend_deliverable_export_job",
+      "talend_deliverables_export_job",
     ],
     weight: 10,
   },
@@ -62,7 +62,7 @@ export const INPUT_RULES: PatternRule[] = [
     ],
     suggestedTools: [
       "talend_job_generate_from_pipeline_spec",
-      "talend_job_validate_design",
+      "talend_validation_validate_design",
     ],
     weight: 3,
   },

@@ -6,6 +6,7 @@ import { buildServerInstructions } from "../../../modules/guide/domain/server-in
 import { getTalendMcpEnv } from "../../../config/env";
 import { CupoDeLlamadas } from "./tool-guard";
 import { dispatchValidated } from "./dispatch";
+import { toCallToolResult } from "../call-tool-result";
 import { getRequestMetadata, idempotencyKeyFromMcpContext } from "./request-context";
 
 function toStandardSchema(schema: unknown) {
@@ -29,14 +30,14 @@ export function createNewMcpServer() {
       {
         description: tool.definition.description,
         inputSchema: toStandardSchema(tool.definition.inputSchema) as Parameters<typeof server.registerTool>[1]["inputSchema"],
-        outputSchema: toStandardSchema(tool.definition.outputSchema ?? GENERIC_TOOL_OUTPUT_SCHEMA) as Parameters<typeof server.registerTool>[1]["outputSchema"],
+        outputSchema: toStandardSchema(GENERIC_TOOL_OUTPUT_SCHEMA) as Parameters<typeof server.registerTool>[1]["outputSchema"],
         annotations: tool.definition.annotations as Parameters<typeof server.registerTool>[1]["annotations"],
         _meta: tool.definition._meta as Record<string, unknown>,
         title: tool.definition.name,
       },
       (async (input: unknown, requestContext: unknown) => {
         const requestMetadata = getRequestMetadata();
-        return dispatchValidated(
+        const result = await dispatchValidated(
           tool.definition.name,
           input,
           tool.definition.inputSchema,
@@ -46,7 +47,8 @@ export function createNewMcpServer() {
             cupo,
             idempotencyKey: requestMetadata.idempotencyKey ?? idempotencyKeyFromMcpContext(requestContext),
           },
-        ) as never;
+        );
+        return toCallToolResult(result, tool.definition.name) as never;
       }) as never,
     );
   }

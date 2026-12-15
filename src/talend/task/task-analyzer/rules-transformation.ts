@@ -25,7 +25,7 @@ export const TRANSFORMATION_RULES: PatternRule[] = [
     suggestedTools: [
       "talend_connection_build_profile",
       "talend_job_generate_from_pipeline_spec",
-      "talend_job_validate_design",
+      "talend_validation_validate_design",
     ],
     weight: 6,
   },

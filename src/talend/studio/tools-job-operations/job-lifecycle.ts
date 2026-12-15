@@ -1,7 +1,7 @@
 ﻿/** Tools de jobOperationsTools: job-lifecycle. */
 import * as z from "zod/v4";
 
-import { bridgeOk, loadBridge } from "../tools-base";
+import { bridgeFail, bridgeOk, loadBridge } from "../tools-base";
 
 import { columnSchema, componentSpecShape, parameterSchema } from "../tools-job-operation-schemas";
 
@@ -16,12 +16,6 @@ import { componentCatalogTools } from "../tools-component-catalog";
 import { nodeConnectionTools } from "../tools-node-connection";
 import { esperarInterfazLibre } from "../interfaz-libre";
 
-const REINTENTOS_INTERFAZ = 3;
-
-function interfazOcupada(error: unknown): boolean {
-  const texto = typeof error === "string" ? error : JSON.stringify(error ?? "");
-  return /ocupad/i.test(texto);
-}
 export const jobLifecycle = [
 {
     name: "talend_job_create_in_studio",
@@ -50,22 +44,29 @@ export const jobLifecycle = [
     }) => {
       const bridge = await loadBridge();
       const crear = () => bridge.createJob({ name, version, folder, description, replace, jobType, framework });
-      // Studio puede tener el hilo de interfaz ocupado (un dialogo modal o una compilacion en curso): se espera
-      // a que responda y se reintenta la creacion solo si el fallo es de interfaz ocupada.
-      await esperarInterfazLibre(bridge);
-      let result = await crear();
-      for (let intento = 1; intento <= REINTENTOS_INTERFAZ && !result.ok && interfazOcupada(result.error); intento++) {
-        await esperarInterfazLibre(bridge);
-        result = await crear();
+      if (!(await esperarInterfazLibre(bridge))) {
+        return bridgeFail({
+          ok: false,
+          source: "unavailable",
+          confidence: "low",
+          endpoint: "/automation/job/create",
+          error: {
+            code: "STUDIO_NOT_READY",
+            message: "Studio no respondio al sondeo previo; no se envio la solicitud de creacion.",
+          },
+        });
       }
-      return bridgeOk({
+      // La creacion es un POST no idempotente: un timeout puede ocurrir despues de crear el job.
+      const result = await crear();
+      const payload = {
         ok: result.ok,
         source: result.source,
         confidence: result.confidence,
         endpoint: "/automation/job/create",
         data: result.data,
         error: result.error,
-      });
+      } as const;
+      return result.ok ? bridgeOk(payload) : bridgeFail(payload);
     },
   },
 {

@@ -20,7 +20,7 @@ describe("analisis de requerimientos: caracterizacion", () => {
     });
 
     expect(result.patronesDetectados).toEqual(["db_to_db_copy"]);
-    expect(result.suggestedTools).toContain("talend_job_validate_design");
+    expect(result.suggestedTools).toContain("talend_validation_validate_design");
   });
 
   test("un enunciado sin patrones da confianza baja y ninguna recomendacion", () => {

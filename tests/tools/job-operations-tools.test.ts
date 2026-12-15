@@ -1,5 +1,6 @@
-import { test, expect, describe } from "bun:test";
+import { test, expect, describe, spyOn } from "bun:test";
 import { jobOperationsTools } from "../../src/talend/studio/tools-job-operations";
+import { TalendStudioBridgeClient } from "../../src/talend/studio/bridge-client";
 
 /**
  * Contrato de las tools que operan sobre el job abierto en Talend Studio.
@@ -56,6 +57,37 @@ describe("Tools de operaciones sobre el job de Studio", () => {
       expect(forma?.shape).toBeDefined();
       expect(Object.keys(forma?.shape ?? {})).toContain("replace");
       expect(Object.keys(forma?.shape ?? {})).toContain("name");
+    });
+
+    test("no repite una creacion cuando un timeout deja incierto si se aplico", async () => {
+      let creates = 0;
+      const fakeBridge = {
+        workbenchState: async () => ({ ok: true }),
+        createJob: async () => {
+          creates++;
+          return {
+            ok: false,
+            source: "unavailable",
+            confidence: "low",
+            endpoint: "/automation/job/create",
+            error: {
+              code: "BRIDGE_UNAVAILABLE",
+              message: "Studio puede estar ocupado; no hubo respuesta antes del timeout",
+            },
+          };
+        },
+      } as unknown as TalendStudioBridgeClient;
+      const createClient = spyOn(TalendStudioBridgeClient, "create").mockResolvedValue(fakeBridge);
+      const tool = byName.get("talend_job_create_in_studio");
+
+      try {
+        const handler = tool?.handler as ((input: { name: string; replace: boolean }) => Promise<unknown>) | undefined;
+        await handler?.({ name: "JOB_TIMEOUT_TEST", replace: false });
+      } finally {
+        createClient.mockRestore();
+      }
+
+      expect(creates).toBe(1);
     });
 
     test("borrar job pide el nombre", () => {

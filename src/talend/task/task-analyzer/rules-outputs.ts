@@ -25,7 +25,7 @@ export const OUTPUT_RULES: PatternRule[] = [
     suggestedTools: [
       "talend_connection_build_profile",
       "talend_job_generate_from_pipeline_spec",
-      "talend_deliverable_export_job",
+      "talend_deliverables_export_job",
     ],
     weight: 5,
   },

@@ -3,6 +3,12 @@ import { adaptToolToMcp } from "../adapt-tool";
 import type { RuntimeTool } from "./types";
 
 import { createSecretsSuggestContextMigrationTool } from "../../modules/secrets/tools/secrets-suggest-context-migration.tool";
+
+import { GenerateRawMappingsUseCase } from "../../modules/datasets/application/generate-raw-mappings.usecase";
+import { InferCsvSchemaUseCase } from "../../modules/datasets/application/infer-csv-schema.usecase";
+import { InspectCsvFolderUseCase } from "../../modules/datasets/application/inspect-csv-folder.usecase";
+import { NodeCsvReaderAdapter } from "../../modules/datasets/adapters/node-csv-reader.adapter";
+import { NodeFileSystemAdapter } from "../../modules/datasets/adapters/node-file-system.adapter";
 import { createSecretsScanProjectTool } from "../../modules/secrets/tools/secrets-scan-project.tool";
 import { createSecretsScanJobTool } from "../../modules/secrets/tools/secrets-scan-job.tool";
 
@@ -65,13 +71,16 @@ import { createCodeModeTools, setCodeModeRegistry } from "../../modules/jobs/too
  * que este modulo importe la cache de runtime.
  */
 export function getModuleTools(listTools: () => McpToolDefinition[]): RuntimeTool[] {
+  const inspectCsvFolderUseCase = new InspectCsvFolderUseCase(new NodeCsvReaderAdapter(), new NodeFileSystemAdapter());
+  const generateRawMappingsUseCase = new GenerateRawMappingsUseCase();
+  const inferCsvSchemaUseCase = new InferCsvSchemaUseCase();
   const rawTools = [
     createSecretsScanProjectTool(),
     createSecretsScanJobTool(),
     createSecretsSuggestContextMigrationTool(),
-    createInspectCsvFolderTool({} as any),
-    createGenerateRawMappingsTool({} as any, {} as any),
-    createInferCsvSchemaTool({} as any, {} as any),
+    createInspectCsvFolderTool(inspectCsvFolderUseCase),
+    createGenerateRawMappingsTool(generateRawMappingsUseCase, inspectCsvFolderUseCase),
+    createInferCsvSchemaTool(inferCsvSchemaUseCase, inspectCsvFolderUseCase),
     talendDiagnoseJobTool,
     talendReportGenerateSnippetsTool,
     createRequirementsAnalyzeTool(),

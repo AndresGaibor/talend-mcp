@@ -27,7 +27,7 @@ export const QUALITY_RULES: PatternRule[] = [
       "validar_modelo_dimensional",
     ],
     suggestedTools: [
-      "talend_dataset_inspect_csv_folder",
+      "talend_datasets_inspect_csv_folder",
       "talend_job_generate_from_pipeline_spec",
       "talend_context_profile_apply_to_job",
     ],

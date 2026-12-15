@@ -17,6 +17,8 @@ import type { BridgeActiveJobModel, BridgeResult } from "./bridge-types";
  * bridge estaba caido.
  */
 export const BUILD_TIMEOUT_MS = 180_000;
+export const JOB_CREATE_TIMEOUT_MS = 30_000;
+export const JOB_COMPILE_TIMEOUT_MS = BUILD_TIMEOUT_MS + 15_000;
 
 /** Plazo de un lote: cubre miles de Jobs a los 0,2 s por Job que da el bridge. */
 export const BUILD_BATCH_TIMEOUT_MS = 300_000;
@@ -80,14 +82,16 @@ export class BridgeJobClient extends BridgeWorkbenchClient {
     return await this.request<Record<string, unknown>>("/automation/job/create", {
       method: "POST",
       body: options,
+      timeoutMs: JOB_CREATE_TIMEOUT_MS,
     });
   }
 
   /** Genera el codigo del job y comprueba que compila, sin ejecutarlo. */
-  async jobCompile(options?: { job?: string }): Promise<BridgeResult<Record<string, unknown>>> {
+  async jobCompile(options?: { job?: string; timeoutMs?: number }): Promise<BridgeResult<Record<string, unknown>>> {
     return await this.request<Record<string, unknown>>("/automation/job/compile", {
       method: "POST",
       body: options ?? {},
+      timeoutMs: options?.timeoutMs ?? JOB_COMPILE_TIMEOUT_MS,
     });
   }
 

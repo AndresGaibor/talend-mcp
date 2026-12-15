@@ -9,7 +9,7 @@ export class NodeCsvReaderAdapter implements ICsvReader {
     let best = ",";
     let bestCount = 0;
     for (const d of delimiters) {
-      const count = (line.match(new RegExp(d === "\t" ? "\\t" : d, "g")) ?? []).length;
+      const count = line.split(d).length - 1;
       if (count > bestCount) {
         bestCount = count;
         best = d;

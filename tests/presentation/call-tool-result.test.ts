@@ -16,13 +16,30 @@ describe("resultado de tool para el protocolo MCP", () => {
     expect(result.structuredContent).toEqual(envelope);
   });
 
-  test("respeta un CallToolResult que ya viene armado", () => {
-    const result = { content: [{ type: "text", text: "hola" }], isError: false };
-    expect(toCallToolResult(result)).toBe(result);
+  test("envuelve structuredContent crudo dentro del envelope de Talend", () => {
+    const result = toCallToolResult({
+      content: [{ type: "text", text: "hola" }],
+      structuredContent: { exists: true },
+      isError: false,
+    }, "talend_can_read_project");
+    expect(result.structuredContent).toEqual({
+      ok: true,
+      source: "talend_can_read_project",
+      confidence: "medium",
+      data: { exists: true },
+    });
   });
 
-  test("serializa texto plano sin structuredContent", () => {
-    const result = toCallToolResult("texto");
-    expect(result).toEqual({ content: [{ type: "text", text: "texto" }] });
+  test("serializa texto plano como respuesta estructurada", () => {
+    const result = toCallToolResult("texto", "talend_example");
+    expect(result).toEqual({
+      content: [{ type: "text", text: "texto" }],
+      structuredContent: {
+        ok: true,
+        source: "talend_example",
+        confidence: "low",
+        data: "texto",
+      },
+    });
   });
 });

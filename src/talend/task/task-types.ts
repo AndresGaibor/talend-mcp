@@ -29,11 +29,11 @@ export type PatrónTalend =
   | "file_watcher_pipeline";
 
 export type ToolSugerida =
-  | "talend_dataset_inspect_csv_folder"
+  | "talend_datasets_inspect_csv_folder"
   | "talend_job_generate_from_pipeline_spec"
-  | "talend_job_validate_design"
+  | "talend_validation_validate_design"
   | "talend_job_run_by_name"
-  | "talend_deliverable_export_job"
+  | "talend_deliverables_export_job"
   | "talend_context_profile_apply_to_job"
   | "talend_connection_build_profile";
 

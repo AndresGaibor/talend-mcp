@@ -74,11 +74,11 @@ export const taskTools = [
         const plan: Array<{ step: number; action: string; tool: string | null; reason: string }> = [];
         let step = 1;
 
-        if (result.suggestedTools.includes("talend_dataset_inspect_csv_folder")) {
+        if (result.suggestedTools.includes("talend_datasets_inspect_csv_folder")) {
           plan.push({
             step: step++,
             action: "Inspeccionar carpeta de CSVs",
-            tool: "talend_dataset_inspect_csv_folder",
+            tool: "talend_datasets_inspect_csv_folder",
             reason: "Necesitamos conocer la estructura de los archivos CSV de entrada",
           });
         }
@@ -92,11 +92,11 @@ export const taskTools = [
           });
         }
 
-        if (result.suggestedTools.includes("talend_job_validate_design")) {
+        if (result.suggestedTools.includes("talend_validation_validate_design")) {
           plan.push({
             step: step++,
             action: "Validar diseño del job",
-            tool: "talend_job_validate_design",
+            tool: "talend_validation_validate_design",
             reason: "Verificar que el job cumple los requisitos del taller",
           });
         }
@@ -119,11 +119,11 @@ export const taskTools = [
           });
         }
 
-        if (result.suggestedTools.includes("talend_deliverable_export_job")) {
+        if (result.suggestedTools.includes("talend_deliverables_export_job")) {
           plan.push({
             step: step++,
             action: "Exportar entregable",
-            tool: "talend_deliverable_export_job",
+            tool: "talend_deliverables_export_job",
             reason: "Empaquetar el job para entrega",
           });
         }

@@ -71,7 +71,7 @@ public final class TalendIntrospectionService {
     }
     payload.put("components", components);
     payload.put("connections", connections);
-    payload.put("unsupported", collectUnsupported(nodes, connections));
+    payload.put("unsupported", collectUnsupported(nodes));
     return payload;
   }
 
@@ -115,7 +115,7 @@ public final class TalendIntrospectionService {
         item.put("class", element != null ? element.getClass().getName() : null);
         String uniqueName = invokeString(element, "getUniqueName");
         item.put("uniqueName", uniqueName);
-        item.put("componentName", invokeString(element, "getComponentName"));
+        item.put("componentName", componentName(element));
         item.put("label", invokeString(element, "getLabel"));
         item.put("name", invokeString(element, "getName"));
         
@@ -142,7 +142,7 @@ public final class TalendIntrospectionService {
     
     payload.put("components", components);
     payload.put("connections", connections);
-    payload.put("unsupported", collectUnsupported(nodes, connections));
+    payload.put("unsupported", collectUnsupported(nodes));
     return payload;
   }
 
@@ -278,7 +278,7 @@ public final class TalendIntrospectionService {
     Map<String, Object> compInfo = new LinkedHashMap<>();
     compInfo.put("uniqueName", uniqueName);
     compInfo.put("label", invokeString(targetNode, "getLabel"));
-    compInfo.put("componentName", invokeString(targetNode, "getComponentName"));
+    compInfo.put("componentName", componentName(targetNode));
     compInfo.put("className", targetNode.getClass().getName());
     
     // Position
@@ -502,6 +502,10 @@ public final class TalendIntrospectionService {
     }
   }
 
+  private static String componentName(Object node) {
+    return invokeString(invoke(node, "getComponent"), "getName");
+  }
+
   private static Map<String, Object> inspectObject(Object value, List<String> methodNames) {
     Map<String, Object> item = new LinkedHashMap<>();
     if (value == null) {
@@ -530,7 +534,7 @@ public final class TalendIntrospectionService {
       Map<String, Object> item = new LinkedHashMap<>();
       item.put("class", element != null ? element.getClass().getName() : null);
       item.put("uniqueName", invokeString(element, "getUniqueName"));
-      item.put("componentName", invokeString(element, "getComponentName"));
+      item.put("componentName", componentName(element));
       item.put("label", invokeString(element, "getLabel"));
       item.put("name", invokeString(element, "getName"));
       items.add(item);
@@ -588,13 +592,10 @@ public final class TalendIntrospectionService {
     return invokeString(value, "getName");
   }
 
-  private static List<String> collectUnsupported(Object nodes, List<Map<String, Object>> connections) {
+  private static List<String> collectUnsupported(Object nodes) {
     List<String> unsupported = new ArrayList<>();
     if (!(nodes instanceof Iterable)) {
       unsupported.add("getGraphicalNodes/getNodes no existe");
-    }
-    if (connections.isEmpty()) {
-      unsupported.add("getConnections no existe");
     }
     return unsupported;
   }
