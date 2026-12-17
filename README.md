@@ -8,8 +8,6 @@
 
 **Deja que tu asistente de IA cree, edite, compile y verifique jobs de Qlik Talend Studio.**
 
-[![CI](https://github.com/AndresGaibor/talend-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/AndresGaibor/talend-mcp/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/AndresGaibor/talend-mcp?color=4cc38a)](https://github.com/AndresGaibor/talend-mcp/releases/latest)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
 ![Talend Studio](https://img.shields.io/badge/Talend%20Studio-8.0.1-blue)
 ![Windows · Linux · macOS](https://img.shields.io/badge/plataformas-Windows%20·%20Linux%20·%20macOS-lightgrey)
@@ -31,27 +29,34 @@ tus proyectos no salen de él.
 
 ## Instalación
 
-Un solo comando descarga el binario, comprueba su checksum, **configura los clientes MCP detectados** y
-**deja el Bridge de Talend Studio al día** desde el release verificado. No hace falta clonar el repositorio
-ni instalar Bun.
+Descomprime el zip en cualquier carpeta. Un solo comando, desde esa carpeta, instala el binario,
+**configura los clientes MCP detectados** y **deja el Bridge de Talend Studio al día**. No descarga nada del
+proyecto: usa el binario de `dist/` (comprobando su checksum si hay `checksums.txt`) o, si no lo hay, lo
+compila con [Bun](https://bun.sh).
 
 **Windows (PowerShell)**
 
 ```powershell
-irm https://github.com/AndresGaibor/talend-mcp/releases/latest/download/install.ps1 | iex
+powershell -ExecutionPolicy Bypass -File scripts\install\install.ps1
 ```
 
 **Linux y macOS**
 
 ```bash
-curl -fsSL https://github.com/AndresGaibor/talend-mcp/releases/latest/download/install.sh | sh
+sh scripts/install/install.sh
 ```
+
+Para preparar `dist/` antes de repartir el zip: `bun run release:build` (binarios y `checksums.txt`; añade
+`talend-bridge-p2.zip` si el plugin ya está construido con Maven, ver `talend-studio-bridge/`). El instalador
+guarda ese update site en `~/.talend-mcp/bridge/` para que `talend-mcp repair` y `bridge install` funcionen sin
+la carpeta del zip.
 
 Reinicia tu cliente y pídele:
 
 > Ejecuta `talend_guide` con `mode: overview`.
 
-Si responde con el mapa de tareas, está listo. Para **actualizar**, vuelve a ejecutar el instalador.
+Si responde con el mapa de tareas, está listo. Para **actualizar**, descomprime la versión nueva y vuelve a
+ejecutar el instalador.
 El instalador confirma qué clientes configuró y te recuerda reiniciarlos. Si no detecta ninguno, deja el
 binario instalado y muestra cómo registrar un cliente manualmente. Si Studio está abierto sin el Bridge,
 cierra Studio y vuelve a ejecutar el mismo comando para completar la instalación.
@@ -94,10 +99,11 @@ Para **desactivar** Talend sin borrar nada, usa `talend-mcp remove`; para borrar
 <br>
 
 Con el binario instalado, el plugin añade la skill que enseña al asistente el flujo correcto y registra
-el servidor:
+el servidor. El marketplace es la propia carpeta del proyecto:
 
 ```
-/plugin install talend-mcp --marketplace AndresGaibor/talend-mcp
+/plugin marketplace add <ruta a la carpeta del proyecto>
+/plugin install talend-mcp@talend-mcp
 ```
 
 </details>
@@ -164,13 +170,13 @@ Bridge y plugin de Studio):
 **Windows (PowerShell)**
 
 ```powershell
-irm https://github.com/AndresGaibor/talend-mcp/releases/latest/download/uninstall.ps1 | iex
+powershell -ExecutionPolicy Bypass -File scripts\install\uninstall.ps1
 ```
 
 **Linux y macOS**
 
 ```bash
-curl -fsSL https://github.com/AndresGaibor/talend-mcp/releases/latest/download/uninstall.sh | sh
+sh scripts/install/uninstall.sh
 ```
 
 Pide confirmación antes de borrar y después indica qué queda pendiente. Para ejecutarlo sin preguntas,
@@ -195,9 +201,7 @@ O desde Studio:
 3. Selecciona `com.andres.talend.bridge` y pulsa **Uninstall**.
 4. Acepta y reinicia Studio.
 
-El plugin forma parte de este repositorio
-([github.com/AndresGaibor/talend-mcp](https://github.com/AndresGaibor/talend-mcp), código en
-`talend-studio-bridge/`). Sin él, el MCP sigue funcionando en
+El plugin forma parte de este proyecto (código en `talend-studio-bridge/`). Sin él, el MCP sigue funcionando en
 [modo offline](docs/MODO-OFFLINE.md) para lotes, migraciones y jobs cerrados. Reinicia el cliente MCP al
 terminar.
 
@@ -260,8 +264,8 @@ publica las del ciclo habitual de un job (preset `agent`). El resto se descubre 
 
 - **Auditoría**: cada llamada queda en `.talend-mcp/audit.jsonl` (herramienta, riesgo, resultado y
   duración; nunca los argumentos).
-- **Binarios verificados**: el instalador no instala si el SHA-256 no coincide con `checksums.txt`. Los
-  binarios no están firmados.
+- **Binarios verificados**: si hay un `checksums.txt` junto al binario, el instalador no instala cuando el
+  SHA-256 no coincide. Los binarios no están firmados.
 
 Más en [SECURITY.md](SECURITY.md).
 
@@ -299,7 +303,7 @@ validación en AWS real. Detalle por familia en [Cobertura](docs/COBERTURA-POR-F
 ## Desarrollo
 
 ```bash
-git clone https://github.com/AndresGaibor/talend-mcp.git && cd talend-mcp
+cd <carpeta del proyecto>
 bun install
 bun run verify        # typecheck, tests y validación de fixtures: debe quedar en verde
 bun run start         # servidor HTTP en http://127.0.0.1:3927/mcp

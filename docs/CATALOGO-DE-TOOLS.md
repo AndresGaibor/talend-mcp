@@ -413,7 +413,7 @@ Saber que hacer, en que orden y con que tool.
 
 Punto de entrada para agentes: mapa de tareas de Talend con la secuencia exacta de tools, busqueda de tools, reglas de configuracion que evitan fallos silenciosos y estado del proyecto y del bridge. Empieza por mode=overview.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_guide
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_guide
 
 Argumentos principales:
 
@@ -432,37 +432,37 @@ Comprobar proyecto, Studio, bridge y permisos de lectura.
 
 Audita el entorno de Talend Studio.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_audit_environment
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_audit_environment
 
 #### `talend_can_read_metadata`
 
 Verifica si se puede leer el directorio .metadata del workspace.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_can_read_metadata
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_can_read_metadata
 
 #### `talend_can_read_process`
 
 Verifica si se puede leer el directorio de procesos del proyecto.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_can_read_process
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_can_read_process
 
 #### `talend_can_read_project`
 
 Verifica si se puede leer el proyecto actual.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_can_read_project
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_can_read_project
 
 #### `talend_diagnose_environment`
 
 Diagnostica el entorno de Talend: plataforma, workspace, proyecto, metadata y proceso del Studio.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_diagnose_environment
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_diagnose_environment
 
 #### `talend_studio_process`
 
 Detecta si Talend Studio está corriendo como proceso en el sistema.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_process
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_process
 
 ### Contextos
 
@@ -472,7 +472,7 @@ Entornos y variables de un job o del proyecto.
 
 Aplica un perfil de contexto a una especificación de job.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_context_profile_apply_to_job
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_context_profile_apply_to_job
 
 Argumentos principales:
 
@@ -483,7 +483,7 @@ Argumentos principales:
 
 Obtiene un perfil de contexto por nombre.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_context_profile_get
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_context_profile_get
 
 Argumentos principales:
 
@@ -493,13 +493,13 @@ Argumentos principales:
 
 Lista todos los perfiles de contexto disponibles.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_context_profile_list
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_context_profile_list
 
 #### `talend_context_profile_load_from_file`
 
 Carga un perfil de contexto desde un archivo JSON externo.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_context_profile_load_from_file
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_context_profile_load_from_file
 
 Argumentos principales:
 
@@ -509,7 +509,7 @@ Argumentos principales:
 
 Crea un contexto del proyecto de Talend (un item de tipo Contexts) con su entorno y sus variables. Si ya existe uno con la misma etiqueta, lo reemplaza.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_create_repository_context
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_create_repository_context
 
 Argumentos principales:
 
@@ -525,7 +525,7 @@ Argumentos principales:
 
 Elimina un contexto completo del proyecto de Talend.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_delete_repository_context
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_delete_repository_context
 
 Argumentos principales:
 
@@ -536,7 +536,7 @@ Argumentos principales:
 
 Elimina una variable de un entorno de un contexto del proyecto de Talend.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_delete_repository_context_parameter
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_delete_repository_context_parameter
 
 Argumentos principales:
 
@@ -549,7 +549,7 @@ Argumentos principales:
 
 Agrega variables al contexto por defecto del job abierto. Solo reemplaza marcadores migration_todo_* vacios creados por el portal.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_add_context_parameters
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_add_context_parameters
 
 Argumentos principales:
 
@@ -561,7 +561,7 @@ Argumentos principales:
 
 Crea un contexto (un entorno) en el job, copiando las variables del entorno por defecto. Se edita con la API de Studio y el job se guarda.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_context_create
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_context_create
 
 Argumentos principales:
 
@@ -572,7 +572,7 @@ Argumentos principales:
 
 Borra un contexto (un entorno) del job. El entorno por defecto no se puede borrar.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_context_delete
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_context_delete
 
 Argumentos principales:
 
@@ -583,7 +583,7 @@ Argumentos principales:
 
 Borra una variable de un contexto del job.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_context_delete_variable
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_context_delete_variable
 
 Argumentos principales:
 
@@ -595,7 +595,7 @@ Argumentos principales:
 
 Crea o cambia una variable de un contexto del job (su nombre, su tipo y su valor). Cada entorno puede tener un valor distinto de la misma variable.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_context_set
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_context_set
 
 Argumentos principales:
 
@@ -609,7 +609,7 @@ Argumentos principales:
 
 Lista los contextos (entornos) del job y sus variables, con el valor de cada variable en cada entorno. Los contextos se leen del modelo de Studio, no del archivo.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_contexts_list
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_contexts_list
 
 Argumentos principales:
 
@@ -619,7 +619,7 @@ Argumentos principales:
 
 Lista los contextos definidos en los jobs de un proyecto Talend.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_project_contexts
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_project_contexts
 
 Argumentos principales:
 
@@ -629,7 +629,7 @@ Argumentos principales:
 
 Lista los contextos del proyecto de Talend (los items de tipo Contexts), con sus entornos y sus variables.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_repository_contexts
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_repository_contexts
 
 Argumentos principales:
 
@@ -639,7 +639,7 @@ Argumentos principales:
 
 Lee los contextos y parámetros de un job.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_read_contexts
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_read_contexts
 
 Argumentos principales:
 
@@ -650,7 +650,7 @@ Argumentos principales:
 
 Lee un contexto del proyecto de Talend: sus entornos y las variables de cada uno, con su valor.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_read_repository_context
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_read_repository_context
 
 Argumentos principales:
 
@@ -661,7 +661,7 @@ Argumentos principales:
 
 Sugiere cómo migrar secretos hardcoded a context profiles.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_secrets_suggest_context_migration
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_secrets_suggest_context_migration
 
 Argumentos principales:
 
@@ -672,7 +672,7 @@ Argumentos principales:
 
 Crea o actualiza una variable de un contexto del proyecto de Talend, en el entorno indicado.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_upsert_repository_context_parameter
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_upsert_repository_context_parameter
 
 Argumentos principales:
 
@@ -688,7 +688,7 @@ Argumentos principales:
 
 Valida que el job use los contextos requeridos.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_context_usage
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_context_usage
 
 Argumentos principales:
 
@@ -703,7 +703,7 @@ Estado y control del workbench de Studio.
 
 Activa un editor por su título.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_activate_editor
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_activate_editor
 
 Argumentos principales:
 
@@ -713,7 +713,7 @@ Argumentos principales:
 
 Obtiene las conexiones entrantes y salientes de un componente activo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_connections
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_connections
 
 Argumentos principales:
 
@@ -723,7 +723,7 @@ Argumentos principales:
 
 Obtiene los detalles completos de un componente del job activo en Talend Studio (parámetros, schemas, conexiones).
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_details
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_details
 
 Argumentos principales:
 
@@ -734,7 +734,7 @@ Argumentos principales:
 
 Obtiene todos los parámetros de configuración de un componente activo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_parameters
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_parameters
 
 Argumentos principales:
 
@@ -744,7 +744,7 @@ Argumentos principales:
 
 Obtiene los schemas y columnas de un componente activo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_schemas
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_component_schemas
 
 Argumentos principales:
 
@@ -754,37 +754,37 @@ Argumentos principales:
 
 Introspecciona el editor activo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_editor_introspect
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_editor_introspect
 
 #### `talend_bridge_active_job_dependencies`
 
 Lista rutinas, módulos y bibliotecas que Talend declara para el job activo. Omite rutas locales y credenciales.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_job_dependencies
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_job_dependencies
 
 #### `talend_bridge_active_job_details`
 
 Obtiene los detalles profundos del job activo en Talend Studio (componentes con posiciones, conexiones).
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_job_details
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_job_details
 
 #### `talend_bridge_active_job_model`
 
 Obtiene el modelo del job activo en Studio.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_job_model
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_active_job_model
 
 #### `talend_bridge_capabilities`
 
 Obtiene las capacidades del plugin bridge.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_capabilities
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_capabilities
 
 #### `talend_bridge_close_editor`
 
 Cierra un editor abierto.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_close_editor
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_close_editor
 
 Argumentos principales:
 
@@ -795,7 +795,7 @@ Argumentos principales:
 
 Cierra los editores de jobs que no tienen cambios sin guardar, para liberar memoria del heap de Studio. Con `prefix` solo cierra los jobs cuyo nombre empieza por ese texto (por ejemplo MCP_L5_, los del arnes). Por defecto solo lista lo que cerraria: con `dryRun: false` lo cierra. No guarda ni descarta nada: un editor con cambios sin guardar se deja abierto.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_close_saved_editors
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_close_saved_editors
 
 Argumentos principales:
 
@@ -806,25 +806,25 @@ Argumentos principales:
 
 Lista los comandos disponibles en el bridge.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_commands
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_commands
 
 #### `talend_bridge_events_clear`
 
 Limpia los eventos del bridge.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_events_clear
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_events_clear
 
 #### `talend_bridge_events_recent`
 
 Obtiene eventos recientes del bridge.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_events_recent
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_events_recent
 
 #### `talend_bridge_execute_command`
 
 Ejecuta un comando en el bridge.
 
-**Uso:** riesgo execute; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_execute_command
+**Uso:** riesgo execute; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_execute_command
 
 Argumentos principales:
 
@@ -835,7 +835,7 @@ Argumentos principales:
 
 Busca editores abiertos en el workbench.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_find_editor
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_find_editor
 
 Argumentos principales:
 
@@ -845,7 +845,7 @@ Argumentos principales:
 
 Obtiene los schemas de entrada y salida de los componentes indicados en Talend Studio. Si no se indican, se infieren del job activo.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_get_selected_components_schemas
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_get_selected_components_schemas
 
 Argumentos principales:
 
@@ -855,19 +855,19 @@ Argumentos principales:
 
 Lista las configuraciones de launch disponibles.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_launch_configs
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_launch_configs
 
 #### `talend_bridge_launch_runs`
 
 Lista las ejecuciones recientes.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_launch_runs
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_launch_runs
 
 #### `talend_bridge_launch_status`
 
 Obtiene el estado de una ejecución.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_launch_status
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_launch_status
 
 Argumentos principales:
 
@@ -877,7 +877,7 @@ Argumentos principales:
 
 Ultimas lineas del Error Log de Talend Studio: errores y avisos de componentes y plugins que no salen en la salida del job. Revisalo despues de ejecutar o compilar, aunque todo haya ido bien.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_log_tail
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_log_tail
 
 Argumentos principales:
 
@@ -887,7 +887,7 @@ Argumentos principales:
 
 Abre la configuración de un componente en Talend Studio.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_open_component_settings
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_open_component_settings
 
 Argumentos principales:
 
@@ -897,7 +897,7 @@ Argumentos principales:
 
 Abre un recurso en el workbench.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_open_resource
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_open_resource
 
 Argumentos principales:
 
@@ -907,31 +907,31 @@ Argumentos principales:
 
 Verifica si el bridge de Talend Studio estÃ¡ disponible.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_ping
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_ping
 
 #### `talend_bridge_probe_classes`
 
 Probe de clases de Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_probe_classes
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_probe_classes
 
 #### `talend_bridge_problems_markers`
 
 Obtiene los markers de problemas del IDE (Eclipse). Para los avisos de un job concreto usa talend_job_problems.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_problems_markers
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_problems_markers
 
 #### `talend_bridge_refresh_workspace`
 
 Refresca el workspace.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_refresh_workspace
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_refresh_workspace
 
 #### `talend_bridge_run_launch_config`
 
 Ejecuta una configuraciÃ³n de launch.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_run_launch_config
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_run_launch_config
 
 Argumentos principales:
 
@@ -943,19 +943,19 @@ Argumentos principales:
 
 Guarda el editor activo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_save_active_editor
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_save_active_editor
 
 #### `talend_bridge_save_all`
 
 Guarda todos los editores.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_save_all
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_save_all
 
 #### `talend_bridge_select_component`
 
 Selecciona y revela un componente en el editor activo de Talend Studio.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_select_component
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_select_component
 
 Argumentos principales:
 
@@ -965,13 +965,13 @@ Argumentos principales:
 
 Obtiene la selecciÃ³n actual en el workbench.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_selection
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_selection
 
 #### `talend_bridge_show_view`
 
 Muestra una vista específica en el workbench.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_show_view
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_show_view
 
 Argumentos principales:
 
@@ -981,19 +981,19 @@ Argumentos principales:
 
 Lista las vistas abiertas en el workbench.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_views
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_views
 
 #### `talend_bridge_workbench_state`
 
 Obtiene el estado actual del workbench.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_workbench_state
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_workbench_state
 
 #### `talend_bridge_workspace_state`
 
 Obtiene el estado del workspace.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_bridge_workspace_state
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_bridge_workspace_state
 
 ### Comandos del IDE
 
@@ -1003,7 +1003,7 @@ Ejecutar comandos de Eclipse permitidos.
 
 Permite un comando peligroso.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_commands_allow
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_commands_allow
 
 Argumentos principales:
 
@@ -1013,7 +1013,7 @@ Argumentos principales:
 
 Bloquea un comando peligroso.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_commands_block
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_commands_block
 
 Argumentos principales:
 
@@ -1023,13 +1023,13 @@ Argumentos principales:
 
 Lista el catálogo de comandos disponibles.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_commands_catalog
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_commands_catalog
 
 #### `talend_commands_execute_safe`
 
 Ejecuta un comando solo si está permitido y es seguro. Los comandos danger requieren allowDanger=true.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_commands_execute_safe
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_commands_execute_safe
 
 Argumentos principales:
 
@@ -1041,13 +1041,13 @@ Argumentos principales:
 
 Sincroniza el catálogo de comandos con los comandos disponibles en el bridge.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_commands_scan
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_commands_scan
 
 #### `talend_commands_search`
 
 Busca comandos por nombre o categoría.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_commands_search
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_commands_search
 
 Argumentos principales:
 
@@ -1061,7 +1061,7 @@ Lanzar jobs y leer su salida, log e historial.
 
 Ejecuta un job por nombre de launch config. Antes de lanzar comprueba si Studio tiene un dialogo modal abierto (STUDIO_DIALOG_OPEN). Con installMissing:true, si lo que bloquea son los modulos de terceros, pulsa la descarga y espera a que termine antes de lanzar (autoInstalledModules lo indica).
 
-**Uso:** riesgo execute; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_run_by_name
+**Uso:** riesgo execute; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_run_by_name
 
 Argumentos principales:
 
@@ -1077,7 +1077,7 @@ Argumentos principales:
 
 Espera a que un launch termine. `terminated: true` solo si Studio lo confirma; `WAIT_TIMEOUT` si sigue en marcha y `WAIT_UNOBSERVED` si el bridge no lo vigila (no se puede confirmar el fin).
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_wait_run
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_wait_run
 
 Argumentos principales:
 
@@ -1088,7 +1088,7 @@ Argumentos principales:
 
 Lee y parsea el último run log de un job mostrando command line y errores.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_read_run_log
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_read_run_log
 
 Argumentos principales:
 
@@ -1099,7 +1099,7 @@ Argumentos principales:
 
 Consulta el estado y el resultado de una ejecución por su runId.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_run_status
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_run_status
 
 Argumentos principales:
 
@@ -1109,7 +1109,7 @@ Argumentos principales:
 
 Analiza los outputs generados por una ejecucion.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_analyze_output
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_analyze_output
 
 Argumentos principales:
 
@@ -1119,7 +1119,7 @@ Argumentos principales:
 
 Recolecta los logs de una ejecucion especifica.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_collect_logs
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_collect_logs
 
 Argumentos principales:
 
@@ -1129,7 +1129,7 @@ Argumentos principales:
 
 Lista las ejecuciones de jobs guardadas en el historial local.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_list
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_list
 
 Argumentos principales:
 
@@ -1140,7 +1140,7 @@ Argumentos principales:
 
 Lee el detalle de una ejecución guardada por su runId.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_read
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_read
 
 Argumentos principales:
 
@@ -1150,7 +1150,7 @@ Argumentos principales:
 
 Ejecuta un job de Talend Studio localmente en el proyecto configurado.
 
-**Uso:** riesgo execute; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_start
+**Uso:** riesgo execute; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_start
 
 Argumentos principales:
 
@@ -1163,7 +1163,7 @@ Argumentos principales:
 
 Inicia una ejecución en segundo plano y devuelve un operationId para consultar estado o cancelarla. Requiere confirm:true.
 
-**Uso:** riesgo execute; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_start_async
+**Uso:** riesgo execute; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_start_async
 
 Argumentos principales:
 
@@ -1177,7 +1177,7 @@ Argumentos principales:
 
 Ejecuta un job exportado (compilado) desde el directorio de builds.
 
-**Uso:** riesgo execute; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_runs_start_exported
+**Uso:** riesgo execute; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_runs_start_exported
 
 Argumentos principales:
 
@@ -1191,7 +1191,7 @@ Argumentos principales:
 
 Lee las últimas líneas de stdout/stderr de una ejecución.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_tail_run_output
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_tail_run_output
 
 Argumentos principales:
 
@@ -1207,7 +1207,7 @@ Explicar un error, mapearlo a un componente y sugerir el fix.
 
 Asocia un error a un componente del job.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_error_map_to_component
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_error_map_to_component
 
 Argumentos principales:
 
@@ -1218,7 +1218,7 @@ Argumentos principales:
 
 Explica un error de Talend. Se puede proveer el mensaje directo o el ID de la ejecución (runId).
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_errors_explain
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_errors_explain
 
 Argumentos principales:
 
@@ -1229,13 +1229,13 @@ Argumentos principales:
 
 Obtiene estadísticas de errores conocidos.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_errors_stats
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_errors_stats
 
 #### `talend_errors_suggest_fix`
 
 Sugiere un fix automático para un error.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_errors_suggest_fix
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_errors_suggest_fix
 
 Argumentos principales:
 
@@ -1252,7 +1252,7 @@ Revisar diseno, contextos, performance y columnas de auditoria.
 
 Valida que el job tenga columnas de audit configuradas correctamente.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_audit_columns
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_audit_columns
 
 Argumentos principales:
 
@@ -1262,7 +1262,7 @@ Argumentos principales:
 
 Valida el diseño de un job contra reglas configurables.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_design
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_design
 
 Argumentos principales:
 
@@ -1273,7 +1273,7 @@ Argumentos principales:
 
 Valida configuración de performance del job (batch size, commits, etc).
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_performance
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_validation_validate_performance
 
 Argumentos principales:
 
@@ -1288,7 +1288,7 @@ Detectar credenciales en claro y migrarlas a contextos.
 
 Escanea un job específico en busca de secretos expuestos.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_secrets_scan_job
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_secrets_scan_job
 
 Argumentos principales:
 
@@ -1299,7 +1299,7 @@ Argumentos principales:
 
 Escanea todo el proyecto en busca de secretos expuestos en archivos .item y .properties.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_secrets_scan_project
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_secrets_scan_project
 
 Argumentos principales:
 
@@ -1313,7 +1313,7 @@ Inspeccionar CSV, inferir schemas y generar mapeos a tablas raw.
 
 Genera mappings completos CSV → tabla raw con columnas técnicas (_load_ts, _load_run).
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_datasets_generate_raw_mappings
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_datasets_generate_raw_mappings
 
 Argumentos principales:
 
@@ -1328,7 +1328,7 @@ Argumentos principales:
 
 Infiere el schema de base de datos a partir de la inspección de un folder de CSVs.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_datasets_infer_csv_schema
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_datasets_infer_csv_schema
 
 Argumentos principales:
 
@@ -1339,7 +1339,7 @@ Argumentos principales:
 
 Inspecciona una carpeta con CSVs y devuelve schema, tipos inferidos y estadísticas.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_datasets_inspect_csv_folder
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_datasets_inspect_csv_folder
 
 Argumentos principales:
 
@@ -1353,7 +1353,7 @@ Reunir archivos, validar y empaquetar un job para entrega.
 
 Construye un job como Build Job: zip autonomo con launcher (_run.bat/_run.sh), jar, lib/ y contexto, extraido en la carpeta de builds. Ejecutalo sin Studio con talend_runs_start_exported. Guarda el job en Studio antes de construirlo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_deliverables_build_job
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_deliverables_build_job
 
 Argumentos principales:
 
@@ -1366,7 +1366,7 @@ Argumentos principales:
 
 Recolecta los archivos asociados a un job para entrega.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_deliverables_collect
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_deliverables_collect
 
 Argumentos principales:
 
@@ -1376,7 +1376,7 @@ Argumentos principales:
 
 Crea un paquete ZIP de entregable.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_deliverables_create_package
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_deliverables_create_package
 
 Argumentos principales:
 
@@ -1388,7 +1388,7 @@ Argumentos principales:
 
 Prepara un paquete de entregable para un job.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_deliverables_export_job
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_deliverables_export_job
 
 Argumentos principales:
 
@@ -1399,7 +1399,7 @@ Argumentos principales:
 
 Valida que un job cumpla con los requisitos de entregable.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_deliverables_validate
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_deliverables_validate
 
 Argumentos principales:
 
@@ -1419,7 +1419,7 @@ Armar y exportar el paquete de evidencia de una ejecucion.
 
 Genera un paquete de evidencia para auditorias y entregas.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_evidence_pack_build
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_evidence_pack_build
 
 Argumentos principales:
 
@@ -1432,7 +1432,7 @@ Argumentos principales:
 
 Exporta un paquete de evidencia generado a una ruta específica.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_evidence_pack_export
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_evidence_pack_export
 
 Argumentos principales:
 
@@ -1443,7 +1443,7 @@ Argumentos principales:
 
 Genera un paquete de evidencia para una ejecucion.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_evidence_pack_generate
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_evidence_pack_generate
 
 Argumentos principales:
 
@@ -1457,7 +1457,7 @@ Generar fragmentos de texto sobre jobs.
 
 Genera fragmentos de texto listos para usar en reportes académicos sobre jobs de Talend.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_report_snippets_generate
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_report_snippets_generate
 
 Argumentos principales:
 
@@ -1471,7 +1471,7 @@ Argumentos principales:
 
 Lista las secciones y categorías de snippets disponibles.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_report_snippets_list
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_report_snippets_list
 
 ### Snapshots
 
@@ -1481,7 +1481,7 @@ Listar, leer, comparar y restaurar copias del proyecto.
 
 Muestra las diferencias entre un snapshot y los archivos actuales.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_snapshots_diff
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_snapshots_diff
 
 Argumentos principales:
 
@@ -1492,7 +1492,7 @@ Argumentos principales:
 
 Lista los snapshots disponibles para el proyecto.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_snapshots_list
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_snapshots_list
 
 Argumentos principales:
 
@@ -1504,7 +1504,7 @@ Argumentos principales:
 
 Lee el contenido de un snapshot específico.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_snapshots_read
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_snapshots_read
 
 Argumentos principales:
 
@@ -1515,7 +1515,7 @@ Argumentos principales:
 
 Restaura archivos desde un snapshot.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_snapshots_restore
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_snapshots_restore
 
 Argumentos principales:
 
@@ -1530,7 +1530,7 @@ Clonar, cambiar, actualizar y revisar el repo del proyecto.
 
 Hace pull en un repositorio y descubre el proyecto Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_repo_pull
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_repo_pull
 
 Argumentos principales:
 
@@ -1540,7 +1540,7 @@ Argumentos principales:
 
 Clona o configura un repositorio Talend desde una fuente remota o local.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_repo_setup
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_repo_setup
 
 Argumentos principales:
 
@@ -1551,13 +1551,13 @@ Argumentos principales:
 
 Lista los repositorios en caché local.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_repo_sources
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_repo_sources
 
 #### `talend_repo_status`
 
 Obtiene el estado de un repositorio Talend (branch, commit, remote).
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_repo_status
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_repo_status
 
 Argumentos principales:
 
@@ -1567,7 +1567,7 @@ Argumentos principales:
 
 Cambia a un repositorio ya clonado y descubre el proyecto Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_repo_switch
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_repo_switch
 
 Argumentos principales:
 
@@ -1581,13 +1581,13 @@ Aprender y validar componentes contra Studio.
 
 Ejecuta mastery para todos los componentes del catálogo.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_all_components
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_all_components
 
 #### `talend_mastery_batch_continue`
 
 Continúa una sesión de aprendizaje por lotes.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_batch_continue
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_batch_continue
 
 Argumentos principales:
 
@@ -1599,7 +1599,7 @@ Argumentos principales:
 
 Inicia una sesión de aprendizaje por lotes de componentes.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_batch_start
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_batch_start
 
 Argumentos principales:
 
@@ -1609,7 +1609,7 @@ Argumentos principales:
 
 Obtiene el estado de una sesión de aprendizaje por lotes.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_batch_status
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_batch_status
 
 Argumentos principales:
 
@@ -1619,7 +1619,7 @@ Argumentos principales:
 
 Ejecuta mastery para un componente específico.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_component
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_component
 
 Argumentos principales:
 
@@ -1629,7 +1629,7 @@ Argumentos principales:
 
 Genera un fixture para probar un componente.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_generate_fixture
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_generate_fixture
 
 Argumentos principales:
 
@@ -1639,7 +1639,7 @@ Argumentos principales:
 
 Aprende un componente específico y guarda su mastery.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_learn_component
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_learn_component
 
 Argumentos principales:
 
@@ -1649,13 +1649,13 @@ Argumentos principales:
 
 Genera un reporte de mastery.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_report
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_report
 
 #### `talend_mastery_validate_in_studio`
 
 Valida que un componente abre en Studio.
 
-**Uso:** riesgo execute; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_validate_in_studio
+**Uso:** riesgo execute; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_validate_in_studio
 
 Argumentos principales:
 
@@ -1665,7 +1665,7 @@ Argumentos principales:
 
 Valida round-trip para un componente.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_validate_roundtrip
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_validate_roundtrip
 
 Argumentos principales:
 
@@ -1676,7 +1676,7 @@ Argumentos principales:
 
 Valida que un componente ejecuta correctamente.
 
-**Uso:** riesgo execute; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_mastery_validate_run
+**Uso:** riesgo execute; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_mastery_validate_run
 
 Argumentos principales:
 
@@ -1692,7 +1692,7 @@ Descubrir componentes, sus parametros, conectores y schemas.
 
 Aplica un parche de parámetros a un componente Talend. Requiere confirmationToken si el preview indica alto riesgo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_apply_patch
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_apply_patch
 
 Argumentos principales:
 
@@ -1706,7 +1706,7 @@ Argumentos principales:
 
 Reconstruye el catálogo de componentes instalados reescaneando los plugins de Talend Studio. Modifica la caché local.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_catalog_rebuild
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_catalog_rebuild
 
 Argumentos principales:
 
@@ -1717,13 +1717,13 @@ Argumentos principales:
 
 Obtiene el estado del catálogo de componentes.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_catalog_status
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_catalog_status
 
 #### `talend_components_compare_schemas`
 
 Compara los schemas de dos componentes y devuelve las diferencias de columnas y tipos. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_compare_schemas
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_compare_schemas
 
 Argumentos principales:
 
@@ -1734,7 +1734,7 @@ Argumentos principales:
 
 Lista los conectores de un componente.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_connectors
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_connectors
 
 Argumentos principales:
 
@@ -1744,7 +1744,7 @@ Argumentos principales:
 
 Devuelve la definicion de un componente de Talend leida de la instalacion de Studio: que parametros son obligatorios y con que valor rellenarlos, que conexiones admite y que artefactos necesita. Funciona sin abrir Studio. Es la forma de saber como se configura un componente sin adivinar.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_definition
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_definition
 
 Argumentos principales:
 
@@ -1759,7 +1759,7 @@ Argumentos principales:
 
 Extrae la definición de schema (nombre, tipo y columnas) de un componente del catálogo. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_extract_schema
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_extract_schema
 
 Argumentos principales:
 
@@ -1769,7 +1769,7 @@ Argumentos principales:
 
 Genera una plantilla de job para un componente.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_generate_template
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_generate_template
 
 Argumentos principales:
 
@@ -1779,7 +1779,7 @@ Argumentos principales:
 
 Sugiere mapeos entre las columnas de dos schemas con un nivel de confianza. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_get_mapping_suggestions
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_get_mapping_suggestions
 
 Argumentos principales:
 
@@ -1790,7 +1790,7 @@ Argumentos principales:
 
 Inspecciona un componente específico.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_inspect
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_inspect
 
 Argumentos principales:
 
@@ -1800,7 +1800,7 @@ Argumentos principales:
 
 Lista los parámetros de un componente.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_parameters
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_parameters
 
 Argumentos principales:
 
@@ -1811,7 +1811,7 @@ Argumentos principales:
 
 Muestra la previsualización (diff) de aplicar un parche de parámetros a un componente.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_preview_patch
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_preview_patch
 
 Argumentos principales:
 
@@ -1824,7 +1824,7 @@ Argumentos principales:
 
 Cambia el label (nombre visible) de un componente Talend de forma segura.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_rename_label
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_rename_label
 
 Argumentos principales:
 
@@ -1837,7 +1837,7 @@ Argumentos principales:
 
 Aplica el cambio en cascada de UNIQUE_NAME usando un token de confirmación.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_rename_unique_name_apply
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_rename_unique_name_apply
 
 Argumentos principales:
 
@@ -1851,7 +1851,7 @@ Argumentos principales:
 
 Genera la previsualización del cambio en cascada de UNIQUE_NAME.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_rename_unique_name_preview
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_rename_unique_name_preview
 
 Argumentos principales:
 
@@ -1864,7 +1864,7 @@ Argumentos principales:
 
 Escanea los componentes instalados en Talend Studio.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_scan_installed
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_scan_installed
 
 Argumentos principales:
 
@@ -1874,7 +1874,7 @@ Argumentos principales:
 
 Busca componentes en el catálogo.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_search
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_search
 
 Argumentos principales:
 
@@ -1885,7 +1885,7 @@ Argumentos principales:
 
 Actualiza la posición posX y posY de un componente Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_update_position
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_update_position
 
 Argumentos principales:
 
@@ -1899,7 +1899,7 @@ Argumentos principales:
 
 Valida el uso de un componente en el proyecto.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_components_validate_usage
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_components_validate_usage
 
 Argumentos principales:
 
@@ -1914,7 +1914,7 @@ Construir perfiles de conexion a base de datos y aplicarlos.
 
 Aplica un perfil de conexión a una especificación de job.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_connection_apply_to_job
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_connection_apply_to_job
 
 Argumentos principales:
 
@@ -1925,7 +1925,7 @@ Argumentos principales:
 
 Construye un perfil de conexión a base de datos.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_connection_build_profile
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_connection_build_profile
 
 Argumentos principales:
 
@@ -1940,7 +1940,7 @@ Argumentos principales:
 
 Detecta los componentes de base de datos disponibles para un tipo de conexión.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_connection_detect_available_db_components
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_connection_detect_available_db_components
 
 Argumentos principales:
 
@@ -1954,7 +1954,7 @@ Instalar artefactos, medir memoria y cerrar dialogos.
 
 Devuelve los parametros de un componente del catalogo de Talend, con su tipo y su valor por defecto. Es la forma de saber como se configura un componente sin adivinar.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_component_parameters
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_component_parameters
 
 Argumentos principales:
 
@@ -1964,7 +1964,7 @@ Argumentos principales:
 
 Mide cuantos componentes del catalogo de Talend se pueden crear, configurar y borrar con el MCP. Tarda minutos, asi que no espera: 'start' la arranca y devuelve enseguida; 'status' da el progreso y, al terminar, el informe; 'cancel' la para.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_coverage
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_coverage
 
 Argumentos principales:
 
@@ -1977,13 +1977,13 @@ Argumentos principales:
 
 Cierra a peticion los dialogos modales CONOCIDOS que bloquean Talend Studio PULSANDO su boton: 'Jobname Error' y 'Save Resource' responden Yes (reemplaza el job o guarda los cambios pendientes). Cualquier otro modal se reporta y se deja abierto. NO es de solo lectura. Para ver que dialogos hay sin tocarlos usa talend_studio_ui_dialogs. El plugin NO cierra modales por su cuenta salvo que la configuracion del bridge tenga autoDismissModals: true.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_dismiss_dialogs
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_dismiss_dialogs
 
 #### `talend_studio_handle_modals`
 
 Lee los dialogos abiertos de Talend Studio (por UI Automation de Windows, sin pasar por el bridge), decide y los contesta: licencias y modulos se aceptan, errores y avisos se registran y se cierran, y una pregunta desconocida contesta lo que no cambia nada. Lo que pide contrasena, campos editables o sobrescribir un archivo se deja para una persona. Cada dialogo queda en logs/modales.jsonl. Con `dryRun` solo lee y dice que haria. Ojo: un dialogo modal bloquea el bridge, asi que esta tool es la forma de destrabarlo.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_handle_modals
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_handle_modals
 
 Argumentos principales:
 
@@ -1993,7 +1993,7 @@ Argumentos principales:
 
 Descarga un artefacto de Maven Central al repositorio local de Talend Studio. Necesario para los componentes cuyo runtime no viene con Studio (por ejemplo el tFileInputJSON, que necesita com.jayway.jsonpath:json-path). Con `file` se instala un jar que ya este en el equipo: los componentes de Talend Exchange (el tMap necesita talend-tmap-dataset) no estan en Maven Central y su dominio no se resuelve desde todas las redes.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_install_artifact
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_install_artifact
 
 Argumentos principales:
 
@@ -2006,13 +2006,13 @@ Argumentos principales:
 
 Instala los modulos de terceros que Studio echa de menos. Necesario para los componentes cuyo runtime no esta descargado (tMap, tJavaRow, tSortRow, tAggregateRow...). Descarga de internet, asi que hay que pedirlo de forma explicita.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_install_modules
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_install_modules
 
 #### `talend_studio_list_components`
 
 Lista los componentes del catalogo de Talend Studio. Sirve para saber que componentes hay disponibles antes de crear un job.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_list_components
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_list_components
 
 Argumentos principales:
 
@@ -2024,7 +2024,7 @@ Argumentos principales:
 
 Dice cuanto heap de memoria lleva usado el JVM de Talend Studio. Las mediciones largas (el codigo generado de cada job) llenan la memoria y el IDE deja de responder: con esta tool se comprueba antes y despues, y con `gc` se pide una recoleccion.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_memory
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_memory
 
 Argumentos principales:
 
@@ -2034,7 +2034,7 @@ Argumentos principales:
 
 Reinicia Talend Studio: cierra la ventana principal, lo vuelve a abrir y espera a que el bridge responda (1-3 min). Es la unica forma de liberar la memoria que Studio retiene tras crear muchos Jobs. Con `onlyIfMemoryAbove` solo reinicia si el heap supera ese porcentaje. Cierra por su cuenta los dialogos abiertos (un modal impide salir) y, si Studio no sale en 2 minutos, termina el proceso (`force`, por defecto). Se rechaza solo si el bridge esta en solo lectura. Cierra el IDE del usuario: los editores sin guardar se pierden y puede pedirse volver a iniciar sesion en Talend Cloud, asi que no la llames sin que haga falta.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_restart
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_restart
 
 Argumentos principales:
 
@@ -2046,7 +2046,7 @@ Argumentos principales:
 
 Compila y ejecuta codigo Java dentro de Talend Studio, con acceso a las APIs del IDE. El codigo debe tener una clase con 'public static Object run()'. Requiere unsafeActions=true en el bridge.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_run_code
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_run_code
 
 Argumentos principales:
 
@@ -2057,13 +2057,13 @@ Argumentos principales:
 
 Lista los dialogos abiertos en Talend Studio (titulo, si son modales, botones y textos) y marca cuales bloquean el IDE, con la accion sugerida. Solo lectura: no pulsa ni cierra nada, y responde al momento. Es la misma comprobacion que hacen talend_job_run_by_name y talend_job_compile antes de actuar.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_ui_dialogs
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_ui_dialogs
 
 #### `talend_studio_ui_inventory`
 
 Inventario de solo lectura de la interfaz de Talend Studio: menus, pestanas de editor y paneles, barras de herramientas, perspectivas, vistas registradas y clases de dialogos y asistentes por bundle. No pulsa, no cierra ni guarda nada. Requiere unsafeActions=true en el bridge.
 
-**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_studio_ui_inventory
+**Uso:** riesgo read; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_studio_ui_inventory
 
 ### Watcher
 
@@ -2073,13 +2073,13 @@ Detectar cambios del workspace en vivo.
 
 Obtiene los últimos cambios detectados por el watcher (archivo modificado, job abierto, error de Studio).
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_latest_changes
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_latest_changes
 
 #### `talend_live_start`
 
 Inicia el watcher reactivo para detectar cambios en el workspace.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_live_start
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_live_start
 
 Argumentos principales:
 
@@ -2090,13 +2090,13 @@ Argumentos principales:
 
 Obtiene el estado actual del watcher de archivos.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_live_status
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_live_status
 
 #### `talend_live_stop`
 
 Detiene el watcher de archivos activo.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_live_stop
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_live_stop
 
 ### Sincronizacion
 
@@ -2106,7 +2106,7 @@ Preparar el estado antes de editar archivos.
 
 Prepara el estado antes de editar un archivo.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_sync_before_file_edit
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_sync_before_file_edit
 
 Argumentos principales:
 
@@ -2118,7 +2118,7 @@ Argumentos principales:
 
 Obtiene el estado de sincronización actual.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_sync_status
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_sync_status
 
 Argumentos principales:
 
@@ -2132,7 +2132,7 @@ Analizar requerimientos y armar planes.
 
 Analiza un enunciado de taller y detecta qué responsabilidades son de Talend vs externas, qué patrones se aplican y qué tools usar.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_task_analyze_requirements
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_task_analyze_requirements
 
 Argumentos principales:
 
@@ -2143,7 +2143,7 @@ Argumentos principales:
 
 Dado un enunciado, construye un plan de ejecución con pasos numerados usando las tools disponibles.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_task_build_execution_plan
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_task_build_execution_plan
 
 Argumentos principales:
 
@@ -2153,7 +2153,7 @@ Argumentos principales:
 
 Extrae solo las responsabilidades específicas de Talend del análisis de un requerimiento.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_task_extract_talend_responsibilities
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_task_extract_talend_responsibilities
 
 Argumentos principales:
 
@@ -2167,7 +2167,7 @@ Medir cuanto de Talend automatiza el MCP.
 
 Genera un reporte de cobertura de la automatización.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_coverage_report
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_coverage_report
 
 ### Analisis en disco
 
@@ -2177,7 +2177,7 @@ Leer jobs, flujos, DQ y logs sin abrir Studio.
 
 Analiza un job Talend y retorna información sobre componentes, conexiones, contextos y problemas.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_analyze_job
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_analyze_job
 
 Argumentos principales:
 
@@ -2187,7 +2187,7 @@ Argumentos principales:
 
 Analiza los logs de un job para detectar errores y generar sugerencias.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_analyze_logs
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_analyze_logs
 
 Argumentos principales:
 
@@ -2197,7 +2197,7 @@ Argumentos principales:
 
 Analiza los componentes tDBOutput (tMysqlOutput, tDBOutput) de un job para mostrar configuración de base de datos.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_analyze_tdboutput
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_analyze_tdboutput
 
 Argumentos principales:
 
@@ -2207,7 +2207,7 @@ Argumentos principales:
 
 Diagnostica un job: componentes, conexiones, contextos, schemas y errores recientes.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_diagnose_job
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_diagnose_job
 
 Argumentos principales:
 
@@ -2217,7 +2217,7 @@ Argumentos principales:
 
 Duplica un análisis DQ existente con un nuevo nombre.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_duplicate_analysis
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_duplicate_analysis
 
 Argumentos principales:
 
@@ -2228,7 +2228,7 @@ Argumentos principales:
 
 Realiza un análisis completo de un job Talend incluyendo componentes, conexiones, contextos, issues de schema y análisis de columnas.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_full_analysis
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_full_analysis
 
 Argumentos principales:
 
@@ -2238,7 +2238,7 @@ Argumentos principales:
 
 Inspecciona un componente específico de un job Talend mostrando sus parámetros, schemas y conexiones.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_inspect_component
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_inspect_component
 
 Argumentos principales:
 
@@ -2250,7 +2250,7 @@ Argumentos principales:
 
 Inspecciona un job completo mostrando todos sus componentes, conexiones, contextos y issues de schema.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_inspect_job
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_inspect_job
 
 Argumentos principales:
 
@@ -2260,7 +2260,7 @@ Argumentos principales:
 
 Lista todos los análisis DQ (Data Profiling) en un proyecto Talend.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_analyses
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_analyses
 
 Argumentos principales:
 
@@ -2270,7 +2270,7 @@ Argumentos principales:
 
 Lee y retorna el contenido de un análisis DQ específico.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_read_analysis
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_read_analysis
 
 Argumentos principales:
 
@@ -2280,7 +2280,7 @@ Argumentos principales:
 
 Muestra el flujo de datos (conexiones) de un job.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_show_flow
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_show_flow
 
 Argumentos principales:
 
@@ -2291,7 +2291,7 @@ Argumentos principales:
 
 Actualiza los metadatos de un análisis DQ (name, status, purpose, description, version, author).
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_update_analysis
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_update_analysis
 
 Argumentos principales:
 
@@ -2312,7 +2312,7 @@ Crear, listar, duplicar y editar jobs.
 
 Ejecuta el job activo en Studio.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_auto_run_active_job
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_auto_run_active_job
 
 Argumentos principales:
 
@@ -2325,7 +2325,7 @@ Argumentos principales:
 
 Elimina un job existente (item + properties) con snapshot recuperable. dryRun por defecto: previsualiza sin borrar.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_delete_job
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_delete_job
 
 Argumentos principales:
 
@@ -2338,13 +2338,13 @@ Argumentos principales:
 
 Detecta los jobs abiertos en Talend Studio desde los archivos workbench XMI.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_detect_open_jobs
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_detect_open_jobs
 
 #### `talend_duplicate_job`
 
 Duplica un job existente con un nombre nuevo.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_duplicate_job
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_duplicate_job
 
 Argumentos principales:
 
@@ -2358,7 +2358,7 @@ Argumentos principales:
 
 Busca scripts de jobs exportados (*_run.sh, *_run.bat) en TALEND_BUILDS_DIR.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_find_exported_jobs
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_find_exported_jobs
 
 Argumentos principales:
 
@@ -2369,13 +2369,13 @@ Argumentos principales:
 
 Detecta el job que probablemente está abierto en Talend Studio.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_get_probable_active_job
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_get_probable_active_job
 
 #### `talend_job_add_node`
 
 Anade un componente al job abierto, con sus parametros por defecto de Studio, y lo configura de forma declarativa (parametros, tablas, schema y, en el tMap, sus transformaciones). Orden recomendado: 1) talend_components_definition {name} para ver que parametros tu pones; 2) esta tool con type y lo que pusiste; 3) talend_job_connect_nodes para conectar; 4) talend_job_compile para comprobar que el codigo compila. El tMap se configura despues de conectar: sus tablas tienen que llamarse como sus conexiones (row1, row2...).
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_add_node
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_add_node
 
 Argumentos principales:
 
@@ -2392,7 +2392,7 @@ Argumentos principales:
 
 Crea o completa una estructura de Jobs con la API de Studio. Valida componentes y conexiones, conserva valores existentes y rechaza destinos ajenos. No ejecuta ni publica Jobs. Devuelve `problems` (errores y avisos de diseno por componente, vista Problemas) del job ya montado: revisalo antes de ejecutar y arregla los errores; despues usa talend_job_verify.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_apply_custom_spec
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_apply_custom_spec
 
 Argumentos principales:
 
@@ -2413,7 +2413,7 @@ Argumentos principales:
 
 Asigna un schema compartido del repositorio a un nodo. Falla en codigo (Zod, fail-fast) si falta algo; no escribe si la asignacion no es valida.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_assign_repository_schema
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_assign_repository_schema
 
 Argumentos principales:
 
@@ -2427,7 +2427,7 @@ Argumentos principales:
 
 Genera el codigo y compila muchos Jobs del repositorio sin abrir editores. Devuelve el resultado de cada Job; no los ejecuta. Para lotes largos usa talend_job_build_batch_start y consulta talend_operations_status. Los Jobs escritos por fichero deben existir en el repositorio de Studio.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_build_batch
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_build_batch
 
 Argumentos principales:
 
@@ -2438,7 +2438,7 @@ Argumentos principales:
 
 Inicia la generación/compilación de varios Jobs en segundo plano y devuelve operationId. Consulta talend_operations_status; talend_operations_cancel detiene el lote entre Jobs y deja terminar las compilaciones ya activas. El estado remoto se puede recuperar tras reiniciar MCP mientras el bridge siga activo.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_build_batch_start
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_build_batch_start
 
 Argumentos principales:
 
@@ -2449,7 +2449,7 @@ Argumentos principales:
 
 Genera el codigo Java del job y comprueba que compila, sin ejecutarlo. Devuelve 'compiles' y, si falla, la linea y el mensaje del error (por ejemplo 'no_comillas cannot be resolved to a variable'). Es la forma de saber si una configuracion genera codigo valido antes de correr el job. Si faltan dependencias Maven las lista en 'missingArtifacts'; con installMissing:true las descarga de Maven Central y vuelve a compilar. Se bloquea con STUDIO_DIALOG_OPEN si hay un dialogo modal abierto en Studio. Tarda unos segundos y ocupa el hilo de la interfaz de Studio mientras genera, igual que un Run.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_compile
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_compile
 
 Argumentos principales:
 
@@ -2461,7 +2461,7 @@ Argumentos principales:
 
 Configura un componente ya anadido al job: sus parametros, sus tablas, su schema o las transformaciones de un tMap. Es la via para retocar un job existente sin recrearlo. Solo cambia lo que le pases; los parametros que no nombres se quedan como estaban. Usa el uniqueName que devolvio talend_job_add_node o talend_job_list_nodes.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_configure_node
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_configure_node
 
 Argumentos principales:
 
@@ -2475,7 +2475,7 @@ Argumentos principales:
 
 Conecta dos nodos del job abierto. Antes de conectar comprueba que el conector sea legal: el tUniqRow saca sus filas por UNIQUE (no por FLOW) y conectar por FLOW compila pero no pasa ninguna fila.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_connect_nodes
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_connect_nodes
 
 Argumentos principales:
 
@@ -2490,7 +2490,7 @@ Argumentos principales:
 
 Crea un job vacio en el repositorio de Talend y lo abre en el editor. El job se crea con la API del IDE, no escribiendo el XML a mano. Con jobType se elige el tipo de job (Standard, Big_Data_Batch para Spark Batch, Big_Data_Stream para Spark Streaming), que decide que paleta de componentes usa el editor.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_create_in_studio
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_create_in_studio
 
 Argumentos principales:
 
@@ -2506,7 +2506,7 @@ Argumentos principales:
 
 Borra un job del repositorio de Talend, con sus archivos. Se borra desde el repositorio, no desde el disco, para que no quede un item fantasma.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_delete_in_studio
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_delete_in_studio
 
 Argumentos principales:
 
@@ -2517,7 +2517,7 @@ Argumentos principales:
 
 Aplica cambios declarativos a un job (add_node, configure, connect...) de forma atómica. dryRun=true previsualiza. mode=auto elige offline o Studio.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_edit
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_edit
 
 Argumentos principales:
 
@@ -2533,7 +2533,7 @@ Argumentos principales:
 
 Edita un job EXISTENTE directamente en su fichero .item, sin abrir Talend Studio: anade o quita componentes, cambia parametros y esquemas, conecta, mueve y pone variables de contexto, todo en un lote atomico (o se aplica entero o no se toca nada). Comprueba la integridad (nombres unicos, conexiones con extremos que existen). Con dryRun devuelve el diff sin escribir. Para crear un job desde cero usa talend_jobs_create_from_spec; para comprobar que compila y ejecuta usa talend_job_verify o talend_job_build_batch.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_edit_offline
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_edit_offline
 
 Argumentos principales:
 
@@ -2548,7 +2548,7 @@ Argumentos principales:
 
 Ejecuta un job ya generado y devuelve su salida (las filas que imprime el tLogRow). Sirve para comprobar que el resultado es el esperado: la vista Run de Studio no se puede leer desde el MCP. 'findings' lista los [WARN], [ERROR], [FATAL] y excepciones de la salida aunque el codigo de salida sea 0: informa de ellos. Para comprobar un job completo (diseno + compilacion + ejecucion) usa talend_job_verify.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_execute
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_execute
 
 Argumentos principales:
 
@@ -2561,7 +2561,7 @@ Argumentos principales:
 
 Genera un job de Talend a partir de una especificación de pipeline.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_generate_from_pipeline_spec
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_generate_from_pipeline_spec
 
 Argumentos principales:
 
@@ -2576,7 +2576,7 @@ Argumentos principales:
 
 Obtiene información de ejecución de un job: ruta del item, propiedades y script.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_info
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_info
 
 Argumentos principales:
 
@@ -2586,7 +2586,7 @@ Argumentos principales:
 
 Inspecciona un job (componentes, conexiones, contextos). detail=full incluye el XML del .item.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_inspect
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_inspect
 
 Argumentos principales:
 
@@ -2598,7 +2598,7 @@ Argumentos principales:
 
 Lista los nodos del job abierto en Studio.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_list_nodes
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_list_nodes
 
 Argumentos principales:
 
@@ -2608,7 +2608,7 @@ Argumentos principales:
 
 Mide el tiempo de ejecuciÃ³n de un job consultando runs anteriores.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_measure_runtime
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_measure_runtime
 
 Argumentos principales:
 
@@ -2620,7 +2620,7 @@ Argumentos principales:
 
 Abre un job del proyecto en el editor de Talend. Necesario antes de operar sobre sus nodos.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_open_in_studio
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_open_in_studio
 
 Argumentos principales:
 
@@ -2632,7 +2632,7 @@ Argumentos principales:
 
 Planifica cambios sobre un job sin aplicarlos: valida las operaciones y devuelve el diff. mode=auto elige offline o Studio.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_plan
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_plan
 
 Argumentos principales:
 
@@ -2647,7 +2647,7 @@ Argumentos principales:
 
 Previsualiza cómo quedaría un pipeline.sin generar el job en Talend.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_preview_pipeline_spec
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_preview_pipeline_spec
 
 Argumentos principales:
 
@@ -2662,7 +2662,7 @@ Argumentos principales:
 
 Errores y avisos de diseno de un job, los de la vista Problemas de Studio (por ejemplo 'No schema has been defined yet' o 'This component should have input link(s)'). Se calculan sin ejecutar el job: sirven para comprobar que abre sin avisos antes de compilarlo. 'clean' es true cuando no hay errores ni avisos.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_problems
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_problems
 
 Argumentos principales:
 
@@ -2672,7 +2672,7 @@ Argumentos principales:
 
 Lista los hallazgos de calidad de un job Talend con severidad y solución sugerida. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_quality_issues
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_quality_issues
 
 Argumentos principales:
 
@@ -2682,7 +2682,7 @@ Argumentos principales:
 
 Genera un reporte de calidad de un job Talend con puntaje, severidad y soluciones sugeridas. Solo lectura.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_quality_report
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_quality_report
 
 Argumentos principales:
 
@@ -2692,7 +2692,7 @@ Argumentos principales:
 
 Ejecuta un job de forma explícita. Requiere confirm=true por los efectos externos.
 
-**Uso:** riesgo execute; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_run
+**Uso:** riesgo execute; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_run
 
 Argumentos principales:
 
@@ -2706,7 +2706,7 @@ Argumentos principales:
 
 Define el schema (las columnas) de un nodo del job abierto. Sin schema, la conexion no propaga columnas y el codigo generado sale mal. Los componentes con schema fijo (tFixedFlowInput) necesitan ademas 'values' para sacar filas.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_set_schema
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_set_schema
 
 Argumentos principales:
 
@@ -2719,7 +2719,7 @@ Argumentos principales:
 
 Cambia parametros o etiqueta de un nodo del job abierto. Guarda los cambios.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_update_node
+**Uso:** riesgo write; escribe/ejecuta; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_update_node
 
 Argumentos principales:
 
@@ -2731,7 +2731,7 @@ Argumentos principales:
 
 Valida una especificación de pipeline antes de generar el job.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_validate_pipeline_spec
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_validate_pipeline_spec
 
 Argumentos principales:
 
@@ -2741,7 +2741,7 @@ Argumentos principales:
 
 Comprueba un job de principio a fin en UNA llamada: (1) errores y avisos de diseno (vista Problemas), (2) que compila, (3) lo ejecuta y revisa su salida buscando [WARN], [ERROR], [FATAL] y excepciones aunque el codigo de salida sea 0. Devuelve 'verdict' (ok | ok_con_avisos | error) con 'problems', 'compiles', 'exitCode', 'lines' y 'findings'. Es la tool que hay que usar tras crear o cambiar un job; informa al usuario de cada aviso. Con run:false solo comprueba diseno y compilacion, sin ejecutar.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_job_verify
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_job_verify
 
 Argumentos principales:
 
@@ -2754,7 +2754,7 @@ Argumentos principales:
 
 Genera y escribe archivos .item y .properties reales en el proyecto Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_apply_pipeline_spec
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_apply_pipeline_spec
 
 Argumentos principales:
 
@@ -2770,7 +2770,7 @@ Argumentos principales:
 
 Crea un job nuevo vacío en el proyecto, con la API de Talend Studio (hace falta Studio abierto).
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_create
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_create
 
 Argumentos principales:
 
@@ -2786,7 +2786,7 @@ Argumentos principales:
 
 Crea MUCHOS jobs a la vez, sin Studio, a partir de una plantilla con {{variables}} y una fila de valores por job (hasta 20000). Requiere confirm:true y autorización destructiva. Escribe los .item y .properties en disco en milisegundos. Con verify:true refresca Studio y compila cada job sin abrir su editor (~0,2 s por job), y devuelve cuales no compilan. Pensada para migraciones masivas.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_create_batch
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_create_batch
 
 Argumentos principales:
 
@@ -2802,7 +2802,7 @@ Argumentos principales:
 
 Crea un job de Talend a partir de una especificacion de componentes y conexiones, y escribe los archivos .item y .properties en el proyecto. Requiere confirmacion.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_create_from_spec
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_create_from_spec
 
 Argumentos principales:
 
@@ -2819,7 +2819,7 @@ Argumentos principales:
 
 Detecta antipatrones de diseño en jobs de Talend.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_detect_antipatterns
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_detect_antipatterns
 
 Argumentos principales:
 
@@ -2830,7 +2830,7 @@ Argumentos principales:
 
 Aplica el MISMO lote de operaciones (add_node, set_params, set_schema, connect...) a muchos jobs a la vez, directamente en disco y sin Studio. Requiere confirm:true y autorización destructiva. Eliges los jobs por lista de nombres o por expresion regular. Cada job es atomico por separado: el que falle la integridad no se toca y se informa, los demas se escriben. Con verify:true compila los modificados.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_edit_batch
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_edit_batch
 
 Argumentos principales:
 
@@ -2848,7 +2848,7 @@ Argumentos principales:
 
 Lista todos los jobs en un proyecto Talend: nombre, version, carpeta, fecha de modificacion y numero de componentes.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_list
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_list
 
 Argumentos principales:
 
@@ -2860,13 +2860,13 @@ Argumentos principales:
 
 Lista los patrones de pipeline disponibles para el editor de especificaciones.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_list_patterns
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_list_patterns
 
 #### `talend_jobs_patch_component`
 
 Aplica un parche a múltiples parámetros de un componente Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_patch_component
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_patch_component
 
 Argumentos principales:
 
@@ -2879,7 +2879,7 @@ Argumentos principales:
 
 Previsualiza un pipeline spec. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_preview_pipeline_spec
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_preview_pipeline_spec
 
 Argumentos principales:
 
@@ -2890,7 +2890,7 @@ Argumentos principales:
 
 Lee un job de Talend: sus componentes, sus conexiones y el XML del .item. Se lee del proyecto, sin necesidad de que Studio este abierto.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_read
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_read
 
 Argumentos principales:
 
@@ -2901,7 +2901,7 @@ Argumentos principales:
 
 Valida un pipeline spec. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_jobs_validate_pipeline_spec
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_jobs_validate_pipeline_spec
 
 Argumentos principales:
 
@@ -2912,7 +2912,7 @@ Argumentos principales:
 
 Mueve un job existente a otra carpeta dentro de process.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_move_job_to_folder
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_move_job_to_folder
 
 Argumentos principales:
 
@@ -2923,7 +2923,7 @@ Argumentos principales:
 
 Renombra un job existente.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_rename_job
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_rename_job
 
 Argumentos principales:
 
@@ -2935,7 +2935,7 @@ Argumentos principales:
 
 Obtiene un resumen detallado del job abierto actualmente en Talend Studio.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_summarize_open_job
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_summarize_open_job
 
 Argumentos principales:
 
@@ -2949,7 +2949,7 @@ Utilidades que no encajan en otra familia.
 
 Añade una conexión entre dos componentes Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_add_connection
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_add_connection
 
 Argumentos principales:
 
@@ -2966,7 +2966,7 @@ Argumentos principales:
 
 Describe un componente Talend: parámetros, esquemas y conexiones. source indica de dónde salen los datos (catalog / studio).
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_component_describe
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_component_describe
 
 Argumentos principales:
 
@@ -2977,7 +2977,7 @@ Argumentos principales:
 
 Lee el SVG original de lienzo de un componente instalado en Talend Studio. Devuelve no disponible si el recurso nativo no existe.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_component_icon
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_component_icon
 
 Argumentos principales:
 
@@ -2987,7 +2987,7 @@ Argumentos principales:
 
 Crea una carpeta dentro de process para organizar jobs.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_create_folder
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_create_folder
 
 Argumentos principales:
 
@@ -2997,7 +2997,7 @@ Argumentos principales:
 
 Elimina un componente Talend y sus conexiones.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_delete_component
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_delete_component
 
 Argumentos principales:
 
@@ -3009,7 +3009,7 @@ Argumentos principales:
 
 Elimina una conexión entre componentes Talend.
 
-**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_delete_connection
+**Uso:** riesgo destructive; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_delete_connection
 
 Argumentos principales:
 
@@ -3021,7 +3021,7 @@ Argumentos principales:
 
 Describe una operación registrada (Code Mode).
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_describe
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_describe
 
 Argumentos principales:
 
@@ -3031,7 +3031,7 @@ Argumentos principales:
 
 Duplica un componente Talend existente.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_duplicate_component
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_duplicate_component
 
 Argumentos principales:
 
@@ -3044,7 +3044,7 @@ Argumentos principales:
 
 Ejecuta una operación registrada y autorizada (Code Mode). Pasa por validación y autorización.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_execute
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_execute
 
 Argumentos principales:
 
@@ -3056,7 +3056,7 @@ Argumentos principales:
 
 Lista todos los componentes de un job.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_components
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_components
 
 Argumentos principales:
 
@@ -3067,7 +3067,7 @@ Argumentos principales:
 
 Lista las launch configurations desde .metadata del workspace.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_launch_configs
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_launch_configs
 
 Argumentos principales:
 
@@ -3077,13 +3077,13 @@ Argumentos principales:
 
 Lista los editores abiertos desde los archivos workbench XMI del workspace.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_open_editors
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_open_editors
 
 #### `talend_list_repository_connections`
 
 Lista las conexiones compartidas del proyecto abierto en Talend Studio. Devuelve nombres y tipos, pero no rutas, parametros ni credenciales. Acepta limit/offset para paginar.
 
-**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_repository_connections
+**Uso:** riesgo write; solo lectura; requiere Studio + bridge. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_repository_connections
 
 Argumentos principales:
 
@@ -3094,7 +3094,7 @@ Argumentos principales:
 
 Lista los schemas compartidos del proyecto abierto en Talend Studio: nombre de la conexion, tipo, nombre del schema y sus columnas (nombre, tipo, longitud, nullable, key). No devuelve rutas, parametros ni credenciales. Acepta limit/offset.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_list_repository_schemas
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_list_repository_schemas
 
 Argumentos principales:
 
@@ -3105,7 +3105,7 @@ Argumentos principales:
 
 Mueve un componente Talend a una nueva posición.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_move_component
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_move_component
 
 Argumentos principales:
 
@@ -3119,7 +3119,7 @@ Argumentos principales:
 
 Solicita la cancelación de una operación asíncrona cuando el backend lo permite; consulta el estado para confirmar el resultado.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_operations_cancel
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_operations_cancel
 
 Argumentos principales:
 
@@ -3129,7 +3129,7 @@ Argumentos principales:
 
 Consulta el estado de una operación asíncrona por operationId, incluido su resultado terminal.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_operations_status
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_operations_status
 
 Argumentos principales:
 
@@ -3139,7 +3139,7 @@ Argumentos principales:
 
 Muestra una previsualización del cambio en un parámetro de componente Talend.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_preview_component_parameter
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_preview_component_parameter
 
 Argumentos principales:
 
@@ -3153,7 +3153,7 @@ Argumentos principales:
 
 Muestra previsualización de eliminación de un componente Talend.
 
-**Uso:** riesgo read; solo lectura; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_preview_delete_component
+**Uso:** riesgo read; solo lectura; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_preview_delete_component
 
 Argumentos principales:
 
@@ -3165,7 +3165,7 @@ Argumentos principales:
 
 Muestra previsualización de eliminación de una conexión Talend.
 
-**Uso:** riesgo read; solo lectura; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_preview_delete_connection
+**Uso:** riesgo read; solo lectura; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_preview_delete_connection
 
 Argumentos principales:
 
@@ -3177,7 +3177,7 @@ Argumentos principales:
 
 Muestra una previsualización del cambio en una columna de schema Talend.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_preview_schema_column
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_preview_schema_column
 
 Argumentos principales:
 
@@ -3192,7 +3192,7 @@ Argumentos principales:
 
 Perfil de un proyecto Talend (solo lectura, sin Studio): inventario de jobs, joblets, contextos, rutinas y metadata, convenciones de nombres, huecos y candidatos de reutilizacion para un proposito.
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_project_profile
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_project_profile
 
 Argumentos principales:
 
@@ -3204,7 +3204,7 @@ Argumentos principales:
 
 Genera una receta de flujo Talend (componentes y conexiones sugeridos) a partir de un objetivo en lenguaje natural. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_recipe_generate
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_recipe_generate
 
 Argumentos principales:
 
@@ -3214,7 +3214,7 @@ Argumentos principales:
 
 Obtiene una receta generada previamente por su identificador. Solo lectura.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_recipe_get
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_recipe_get
 
 Argumentos principales:
 
@@ -3224,7 +3224,7 @@ Argumentos principales:
 
 Genera fragmentos de texto listos para usar en reportes académicos sobre jobs de Talend.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_report_generate_snippets
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_report_generate_snippets
 
 Argumentos principales:
 
@@ -3236,7 +3236,7 @@ Argumentos principales:
 
 Analiza los requisitos técnicos del proyecto y genera un reporte de cumplimiento.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_requirements_analyze_project
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_requirements_analyze_project
 
 Argumentos principales:
 
@@ -3246,7 +3246,7 @@ Argumentos principales:
 
 Construye un checklist de requisitos técnicos con items auditables.
 
-**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_requirements_build_checklist
+**Uso:** riesgo write; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_requirements_build_checklist
 
 Argumentos principales:
 
@@ -3256,7 +3256,7 @@ Argumentos principales:
 
 Añade una conexión entre dos componentes de forma segura.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_safe_add_connection
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_safe_add_connection
 
 Argumentos principales:
 
@@ -3270,7 +3270,7 @@ Argumentos principales:
 
 Edita un parámetro de componente de forma segura.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_safe_edit_component_parameter
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_safe_edit_component_parameter
 
 Argumentos principales:
 
@@ -3284,7 +3284,7 @@ Argumentos principales:
 
 Aplica un patch multi-parámetro a un componente de forma segura.
 
-**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_safe_patch_component
+**Uso:** riesgo write; escribe/ejecuta; requiere confirmacion; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_safe_patch_component
 
 Argumentos principales:
 
@@ -3297,7 +3297,7 @@ Argumentos principales:
 
 Busca operaciones del catálogo por texto (Code Mode).
 
-**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_search
+**Uso:** riesgo read; solo lectura; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_search
 
 Argumentos principales:
 
@@ -3308,7 +3308,7 @@ Argumentos principales:
 
 Actualiza un parámetro de un componente Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_update_component_parameter
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_update_component_parameter
 
 Argumentos principales:
 
@@ -3322,7 +3322,7 @@ Argumentos principales:
 
 Actualiza una columna de schema de un componente Talend.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_update_schema_column
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_update_schema_column
 
 Argumentos principales:
 
@@ -3337,7 +3337,7 @@ Argumentos principales:
 
 Muestra el contenido de un archivo de log con opción de filtrar y limitar líneas.
 
-**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#talend_view_logs
+**Uso:** riesgo write; escribe/ejecuta; funciona sin Studio. **Version:** 1.0.0. **Docs:** docs/CATALOGO-DE-TOOLS.md#talend_view_logs
 
 Argumentos principales:
 

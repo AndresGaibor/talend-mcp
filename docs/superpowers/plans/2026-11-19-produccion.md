@@ -195,7 +195,7 @@ Escenarios: listar los jobs que usan `tMap`; crear un job CSV → filtro → CSV
 - Produces: `compareVersions(a: string, b: string): -1 | 0 | 1` (semver sin prerelease); `assetNameFor(platform: NodeJS.Platform, arch: string): string` (`talend-mcp-windows-x64.exe`, `talend-mcp-linux-x64`, `talend-mcp-darwin-arm64`, `talend-mcp-darwin-x64`); `runUpdateCommand(opts: { check: boolean }): Promise<number>`.
 
 - [ ] **Step 1: Tests** `compareVersions ordena 0.1.1 < 0.1.10 < 0.2.0`; `assetNameFor devuelve el nombre de cada plataforma`; `reemplazar un ejecutable en uso falla con un mensaje claro y deja el original intacto` (Review Focus 2, con un archivo bloqueado simulado); `--check no descarga nada`.
-- [ ] **Step 2:** ejecutar → FALLA. **Step 3: Implementar** consultando `https://api.github.com/repos/AndresGaibor/talend-mcp/releases/latest`, descargando el asset y `checksums.txt` (misma verificación que `verifyChecksum` de `src/cli/bridge-command.ts`) y reemplazando con rename: el ejecutable actual pasa a `.old`, el nuevo ocupa su sitio; si el segundo paso falla, se restaura el `.old`.
+- [ ] **Step 2:** ejecutar → FALLA. **Step 3: Implementar** consultando la API de releases del repositorio, descargando el asset y `checksums.txt` (misma verificación que `verifyChecksum` de `src/cli/bridge-command.ts`) y reemplazando con rename: el ejecutable actual pasa a `.old`, el nuevo ocupa su sitio; si el segundo paso falla, se restaura el `.old`.
 - [ ] **Step 4:** PASA. **Step 5: Commit** `feat(cli): talend-mcp update`.
 
 ## Fase F: Superficie de tools
@@ -244,7 +244,7 @@ No son tareas de código. Cada una necesita una respuesta antes de ejecutarse.
 | D1. Studio en vivo en CI | Runner autoalojado en una máquina con Studio y `STUDIO_ENABLED=true`, o seguir manual | Runner autoalojado si hay una máquina estable; si no, ejecutar la fase C antes de cada release |
 | D2. Firma de binarios | Certificado Authenticode (coste, evita SmartScreen) o solo attestations (gratis) | Attestations ahora (T4); firma cuando haya usuarios fuera de la organización |
 | D3. Historial de git | Reescribir con `git filter-repo` para quitar el correo y el nombre de proyecto (fuerza el push y rompe los tags publicados) o dejarlo | Dejarlo salvo que el cliente lo exija; ya no hay datos nuevos |
-| D4. Protección de `main` | `gh api` para exigir los checks `test (ubuntu-latest)`, `test (windows-latest)`, `test (macos-latest)` y `Plugin Java (Tycho)` y un `CODEOWNERS` con `* @AndresGaibor` | Hacerlo |
+| D4. Protección de `main` | `gh api` para exigir los checks `test (ubuntu-latest)`, `test (windows-latest)`, `test (macos-latest)` y `Plugin Java (Tycho)` y un `CODEOWNERS` con el propietario del repositorio | Hacerlo |
 
 ## Definición de «listo para producción»
 

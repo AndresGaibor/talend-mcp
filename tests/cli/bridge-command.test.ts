@@ -1,6 +1,9 @@
 import { describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
-import { verifyChecksum } from "../../src/cli/bridge-command";
+import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { localUpdateSites, verifyChecksum } from "../../src/cli/bridge-command";
 import { bridgeJarVersion } from "../../scripts/install-bridge";
 
 const bytes = new TextEncoder().encode("contenido del zip");
@@ -17,6 +20,21 @@ describe("verifyChecksum", () => {
 
   test("rechaza si checksums.txt no lista el archivo", () => {
     expect(() => verifyChecksum(bytes, `${sha}  otro.exe\n`)).toThrow(/no lista/);
+  });
+});
+
+describe("localUpdateSites", () => {
+  test("la copia que deja el instalador va primero y no hay red de por medio", () => {
+    const home = mkdtempSync(join(tmpdir(), "talend-home-"));
+    mkdirSync(join(home, ".talend-mcp", "bridge"), { recursive: true });
+    const zip = join(home, ".talend-mcp", "bridge", "talend-bridge-p2.zip");
+    writeFileSync(zip, "zip");
+    expect(localUpdateSites(home, join(home, "no-existe", "talend-mcp.exe"))[0]).toBe(zip);
+  });
+
+  test("sin ninguna copia local no devuelve nada del home", () => {
+    const home = mkdtempSync(join(tmpdir(), "talend-home-"));
+    expect(localUpdateSites(home, join(home, "x", "talend-mcp.exe")).some((p) => p.startsWith(home))).toBe(false);
   });
 });
 

@@ -4,6 +4,17 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 [SemVer](https://semver.org/lang/es/). El workflow de release usa la sección de la versión como
 notas del release: una versión sin sección no se publica.
 
+## [Unreleased]
+
+### Cambiado
+
+- El proyecto es autocontenido: los instaladores (`scripts/install/*`) se lanzan desde la carpeta del proyecto,
+  toman el binario de `dist/` (con `checksums.txt` verificado) o lo compilan con Bun, y guardan el update site
+  del Bridge en `~/.talend-mcp/bridge/`. `bridge install` y `repair` usan ese update site local en lugar de
+  descargarlo. `release:build` añade `talend-bridge-p2.zip` a `dist/` si está construido.
+- `docsUrl` de las tools apunta a `docs/CATALOGO-DE-TOOLS.md#<tool>` (ruta relativa), no a GitHub.
+- Quitadas las plantillas de issues y de PR, los badges del repositorio y los enlaces al repositorio remoto.
+
 ## [0.1.6] - 2026-11-25
 
 ### Añadido

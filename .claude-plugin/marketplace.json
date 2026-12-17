@@ -1,6 +1,6 @@
 {
   "name": "talend-mcp",
-  "owner": { "name": "AndresGaibor" },
+  "owner": { "name": "Andres Gaibor" },
   "description": "Plugins de talend-mcp para Claude Code.",
   "plugins": [
     {

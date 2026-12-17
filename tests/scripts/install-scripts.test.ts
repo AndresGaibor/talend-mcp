@@ -19,6 +19,12 @@ describe("instaladores y desinstaladores", () => {
     }
   });
 
+  test("los instaladores no descargan nada del proyecto", () => {
+    for (const path of ["scripts/install/install.ps1", "scripts/install/install.sh", "scripts/install/uninstall.ps1", "scripts/install/uninstall.sh"]) {
+      expect(read(path)).not.toMatch(/github\.com|Invoke-WebRequest|curl |RELEASE_URL/);
+    }
+  });
+
   test("los instaladores configuran clientes y reparan el Bridge", () => {
     for (const path of ["scripts/install/install.ps1", "scripts/install/install.sh"]) {
       const script = read(path);
@@ -43,7 +49,7 @@ describe("instaladores y desinstaladores", () => {
   test("el README muestra como desactivar y como desinstalar", () => {
     const readme = read("README.md");
     expect(readme).toContain("talend-mcp remove");
-    expect(readme).toContain("releases/latest/download/uninstall.ps1");
-    expect(readme).toContain("releases/latest/download/uninstall.sh");
+    expect(readme).toContain("scripts\\install\\uninstall.ps1");
+    expect(readme).toContain("scripts/install/uninstall.sh");
   });
 });

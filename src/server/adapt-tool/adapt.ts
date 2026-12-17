@@ -5,7 +5,7 @@ import { convertInputSchema } from "./input-schema";
 import { resolveOutputSchema } from "./output-schema";
 
 export function withDocs(definition: McpToolDefinition): McpToolDefinition {
-  const docsUrl = `https://github.com/AndresGaibor/talend-mcp/blob/main/docs/CATALOGO-DE-TOOLS.md#${definition.name}`;
+  const docsUrl = `docs/CATALOGO-DE-TOOLS.md#${definition.name}`;
   return {
     ...definition,
     docsUrl,

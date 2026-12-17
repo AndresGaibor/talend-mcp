@@ -3,10 +3,6 @@
   "version": "0.1.6",
   "description": "Servidor MCP local para crear, editar, compilar y ejecutar jobs de Qlik Talend Studio.",
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/AndresGaibor/talend-mcp.git"
-  },
   "module": "index.ts",
   "type": "module",
   "private": true,

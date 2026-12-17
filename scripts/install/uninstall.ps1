@@ -1,5 +1,5 @@
 # Desinstala talend-mcp en Windows: quita la entrada de los clientes MCP, el PATH y los datos locales.
-#   irm https://github.com/AndresGaibor/talend-mcp/releases/latest/download/uninstall.ps1 | iex
+#   powershell -ExecutionPolicy Bypass -File scripts\install\uninstall.ps1
 # Variables: TALEND_MCP_YES=1 (sin confirmacion), TALEND_MCP_KEEP_STATE=1 (conservar el historial)
 $ErrorActionPreference = 'Stop'
 $root = Join-Path $HOME '.talend-mcp'

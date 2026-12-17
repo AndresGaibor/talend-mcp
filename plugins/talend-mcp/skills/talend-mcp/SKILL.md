@@ -139,7 +139,7 @@ crear o editar jobs en lote.
 
 ## Dónde leer más
 
-En https://github.com/AndresGaibor/talend-mcp/tree/main/docs (o en `docs/` del repositorio):
+En `docs/` de la carpeta del proyecto:
 
 - `docs/AGENTE-EXTERNO.md`: configurar un componente en ocho llamadas, con ejemplo copiable.
 - `docs/GUIA-AGENTE.md`: flujo completo, reglas de configuración, errores.

@@ -1,19 +1,28 @@
 import { createHash } from "node:crypto";
-import { mkdirSync, mkdtempSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join, resolve } from "node:path";
-import { VERSION } from "../version";
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
 
 const ASSET = "talend-bridge-p2.zip";
+const ROOT = join(import.meta.dir, "..", "..");
 
-/** Fuente del update site: la misma version del release, o la que indique TALEND_MCP_RELEASE_URL. */
-const releaseBase = (): string =>
-  (process.env.TALEND_MCP_RELEASE_URL?.trim() || `https://github.com/AndresGaibor/talend-mcp/releases/download/v${VERSION}`).replace(/\/+$/, "");
+/**
+ * Donde puede estar el update site del Bridge sin descargar nada: la copia que deja el instalador, junto al
+ * binario y, desde una copia del codigo, `dist/`. No se busca en `target/` de Maven: puede ser un build viejo que
+ * degradaria el plugin; `release:build` lo copia a `dist/` cuando se decide.
+ */
+export function localUpdateSites(home: string = homedir(), execPath: string = process.execPath): string[] {
+  return [join(home, ".talend-mcp", "bridge", ASSET), join(dirname(execPath), ASSET), join(ROOT, "dist", ASSET)].filter((p) => existsSync(p));
+}
 
-async function download(url: string): Promise<Uint8Array> {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`No se pudo descargar ${url} (HTTP ${response.status})`);
-  return new Uint8Array(await response.arrayBuffer());
+/** Verifica el zip solo si junto a el hay un checksums.txt que lo lista (el instalador lo deja asi). */
+function verifyIfListed(zipPath: string, bytes: Uint8Array): boolean {
+  const sums = join(dirname(zipPath), "checksums.txt");
+  if (!existsSync(sums)) return false;
+  const text = readFileSync(sums, "utf8");
+  if (!text.split(/\r?\n/).some((l) => l.includes(ASSET))) return false;
+  verifyChecksum(bytes, text);
+  return true;
 }
 
 /** Sin checksum no se instala: el plugin se ejecuta dentro de Studio, con acceso a tus proyectos. */
@@ -45,7 +54,7 @@ function findRepo(dir: string): string | null {
   return null;
 }
 
-/** `talend-mcp bridge install [--from <zip|carpeta>] [--dry-run]` o `bridge uninstall [--dry-run]` */
+/** `talend-mcp bridge install [--from <zip|carpeta>] [--dry-run]` o `bridge uninstall [--dry-run]`. Sin `--from`, usa el update site local. */
 export async function runBridgeCommand(opts: { action?: string; from?: string; dryRun: boolean }): Promise<number> {
   if (opts.action === "uninstall") {
     try {
@@ -65,20 +74,18 @@ export async function runBridgeCommand(opts: { action?: string; from?: string; d
   const work = mkdtempSync(join(tmpdir(), "talend-bridge-"));
   try {
     let repoDir: string;
-    if (opts.from && statSync(resolve(opts.from)).isDirectory()) {
-      repoDir = resolve(opts.from);
+    const source = opts.from ? resolve(opts.from) : localUpdateSites()[0];
+    if (!source) {
+      throw new Error(
+        `No hay un update site local del Bridge (${ASSET}). Indica uno con --from <zip|carpeta> o genera el plugin ` +
+          `(cd talend-studio-bridge && mvn clean verify -DskipTests) y repite desde la copia del proyecto.`,
+      );
+    }
+    if (statSync(source).isDirectory()) {
+      repoDir = source;
     } else {
-      let zipPath: string;
-      if (opts.from) {
-        zipPath = resolve(opts.from);
-      } else {
-        console.log(`Descargando ${ASSET} (${releaseBase()}) ...`);
-        const bytes = await download(`${releaseBase()}/${ASSET}`);
-        verifyChecksum(bytes, new TextDecoder().decode(await download(`${releaseBase()}/checksums.txt`)));
-        zipPath = join(work, ASSET);
-        writeFileSync(zipPath, bytes);
-        console.log("Checksum verificado.");
-      }
+      const zipPath = source;
+      if (verifyIfListed(zipPath, new Uint8Array(readFileSync(zipPath)))) console.log("Checksum verificado.");
       const dest = join(work, "update-site");
       mkdirSync(dest);
       extract(zipPath, dest);

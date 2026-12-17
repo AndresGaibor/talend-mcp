@@ -5,24 +5,26 @@ Cursor, Codex CLI y Gemini CLI. Todos usan el mismo servidor; solo cambia el arc
 
 ## 1. Instalación rápida (recomendada)
 
-No hace falta clonar el repositorio ni instalar Bun: cada release publica un binario único.
+Todo viene en la carpeta del proyecto (el zip descomprimido); no se descarga nada del proyecto. Desde esa carpeta:
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://github.com/AndresGaibor/talend-mcp/releases/latest/download/install.ps1 | iex
+powershell -ExecutionPolicy Bypass -File scripts\install\install.ps1
 ```
 
 **Linux y macOS:**
 
 ```bash
-curl -fsSL https://github.com/AndresGaibor/talend-mcp/releases/latest/download/install.sh | sh
+sh scripts/install/install.sh
 ```
 
-El instalador descarga el binario a `~/.talend-mcp/bin`, comprueba su SHA-256 contra
-`checksums.txt` del mismo release (si no coincide, no instala), lo añade al PATH, ejecuta
-`talend-mcp setup`, que **detecta tus clientes y los configura**, y después ejecuta
-`talend-mcp repair` para dejar el plugin de Studio al día:
+El instalador toma el binario de `dist/` (o `TALEND_MCP_BINARY`) y, si hay un `checksums.txt` al lado, comprueba
+su SHA-256 (si no coincide, no instala); si no hay binario, lo compila con [Bun](https://bun.sh). Lo deja en
+`~/.talend-mcp/bin`, guarda el update site del Bridge (`talend-bridge-p2.zip`) en `~/.talend-mcp/bridge`, lo
+añade al PATH, ejecuta `talend-mcp setup`, que **detecta tus clientes y los configura**, y después ejecuta
+`talend-mcp repair` para dejar el plugin de Studio al día. Quien prepara el zip genera `dist/` con
+`bun run release:build`:
 
 ```bash
 talend-mcp setup --dry-run                  # ver qué haría, sin escribir nada
@@ -37,32 +39,34 @@ nativo de Copilot), `cursor`, `gemini`, `codex`. `setup` no toca otros servidore
 `talend-mcp`, guarda una copia `<archivo>.bak-talend-mcp` la primera vez, y si un archivo no es
 JSON válido (por ejemplo, con comentarios) lo deja intacto y te lo dice. Reinicia el cliente después.
 
-**Actualizar:** vuelve a ejecutar el instalador. Cierra antes el cliente que tenga el servidor abierto.
+**Actualizar:** descomprime la versión nueva y vuelve a ejecutar el instalador. Cierra antes el cliente que
+tenga el servidor abierto.
 Para comprobar la versión: `talend-mcp version`.
 
-**Desinstalar:** el release publica `uninstall.ps1` y `uninstall.sh`, que quitan las entradas de los
+**Desinstalar:** `scripts/install/uninstall.ps1` o `uninstall.sh` (se lanzan igual que el instalador) quitan las entradas de los
 clientes, el PATH, los datos locales y, antes de borrar el binario, el plugin Bridge con
 `talend-mcp bridge uninstall`. p2 necesita Studio cerrado: si está abierto, el script avisa y deja el plugin
 para que lo quites después, a mano desde **Help > About > Installation Details > Installed Software**
 (`com.andres.talend.bridge`). También puedes desactivar solo el servidor con `talend-mcp remove`.
 
-**Variables del instalador:** `TALEND_MCP_NO_SETUP=1` (solo instala el binario),
-`TALEND_MCP_NO_PATH=1` (no toca el PATH), `TALEND_MCP_RELEASE_URL` (otra fuente, por ejemplo un espejo
-interno).
+**Variables del instalador:** `TALEND_MCP_BINARY` (ruta a un binario ya construido),
+`TALEND_MCP_NO_SETUP=1` (solo instala el binario), `TALEND_MCP_NO_PATH=1` (no toca el PATH).
 
 ### Alternativa: plugin de Claude Code
 
-Con el binario ya instalado, el plugin añade la skill que enseña a usar el MCP y registra el servidor:
+Con el binario ya instalado, el plugin añade la skill que enseña a usar el MCP y registra el servidor.
+El marketplace es la propia carpeta del proyecto:
 
 ```
-/plugin install talend-mcp --marketplace AndresGaibor/talend-mcp
+/plugin marketplace add <ruta a la carpeta del proyecto>
+/plugin install talend-mcp@talend-mcp
 ```
 
 ### Plugin de Studio (trabajo en vivo)
 
-Para crear y editar jobs abiertos en Studio hace falta el plugin Java. Un comando lo instala desde el
-release de tu misma versión (descarga `talend-bridge-p2.zip`, comprueba su SHA-256 y usa el director de p2
-de tu Studio):
+Para crear y editar jobs abiertos en Studio hace falta el plugin Java. Un comando lo instala desde el update
+site local (`~/.talend-mcp/bridge/talend-bridge-p2.zip`, que deja el instalador; comprueba su SHA-256 si hay
+`checksums.txt` al lado) y usa el director de p2 de tu Studio:
 
 ```bash
 talend-mcp repair --dry-run           # explica qué arreglaría, sin tocar Studio
@@ -84,8 +88,9 @@ pendiente: cierra Studio y repite `talend-mcp repair`.
 `bridge uninstall` usa el mismo director de p2 y también exige Studio cerrado. Sin el plugin, el MCP sigue
 funcionando en modo offline.
 
-Si Studio no se detecta, define `TALEND_STUDIO_HOME` (la carpeta con `plugins/` y `features/`). Sin red,
-descarga el zip del release y usa `talend-mcp bridge install --from <zip|carpeta>`. La instalación manual
+Si Studio no se detecta, define `TALEND_STUDIO_HOME` (la carpeta con `plugins/` y `features/`). Con otro
+update site, usa `talend-mcp bridge install --from <zip|carpeta>`; para generarlo,
+`cd talend-studio-bridge && mvn clean verify -DskipTests`. La instalación manual
 sigue disponible: en Studio, **Help, Install New Software, Add, Archive**. Sin el plugin funciona el modo
 offline (lotes, migraciones, jobs cerrados): ver [MODO-OFFLINE.md](MODO-OFFLINE.md).
 

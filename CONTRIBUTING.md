@@ -30,5 +30,7 @@ bun run verify             # typecheck, tests y validación de fixtures; debe qu
 2. Pasa la sección `Unreleased` de `CHANGELOG.md` a `## [X.Y.Z] - AAAA-MM-DD`.
 3. Si cambiaste `.claude/skills/talend-mcp/SKILL.md`, cópialo a
    `plugins/talend-mcp/skills/talend-mcp/SKILL.md` (el mismo test lo comprueba).
-4. Commit, `git tag vX.Y.Z` y `git push origin main vX.Y.Z`. El workflow `Release` compila los
-   binarios, construye el plugin Java y crea el release.
+4. Commit y `git tag vX.Y.Z`. Para repartir sin repositorio, `bun run release:build` deja en `dist/` los
+   binarios, `checksums.txt` y, si el plugin Java ya está construido (`mvn clean verify -DskipTests` en
+   `talend-studio-bridge/`), `talend-bridge-p2.zip`; se reparte el zip de la carpeta del proyecto. Con un
+   repositorio con CI, el workflow `Release` hace lo mismo al empujar la etiqueta.

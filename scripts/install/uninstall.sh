@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
 # Desinstala talend-mcp en Linux o macOS: quita la entrada de los clientes MCP y los datos locales.
-#   curl -fsSL https://github.com/AndresGaibor/talend-mcp/releases/latest/download/uninstall.sh | sh
+#   sh scripts/install/uninstall.sh
 # Variables: TALEND_MCP_YES=1 (sin confirmacion), TALEND_MCP_KEEP_STATE=1 (conservar el historial)
 set -eu
 ROOT="$HOME/.talend-mcp"
